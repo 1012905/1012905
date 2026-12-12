@@ -24,8 +24,8 @@ jobs:
       - name: Fetch latest quotes and update READMEs
         run: python scripts/update_market.py
 
-      - name: Refresh local GitHub activity chart
-        run: python scripts/update_activity.py
+      - name: Refresh GitHub stats, languages and activity (Rust)
+        run: cargo run --release --manifest-path rust-profile/Cargo.toml
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

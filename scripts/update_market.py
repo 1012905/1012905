@@ -175,7 +175,11 @@ def svg_card(item: dict, lang: str) -> str:
     price = float(item["f2"])
     pct = float(item["f3"])
     change = float(item["f4"])
-    color, arrow = trend(pct)
+    if zh:
+        color = "#e74c3c" if pct > 0 else "#2ea44f" if pct < 0 else "#8b949e"
+    else:
+        color = "#2ea44f" if pct > 0 else "#e74c3c" if pct < 0 else "#8b949e"
+    arrow = "▲" if pct > 0 else "▼" if pct < 0 else "—"
     high = float(item["f15"])
     low = float(item["f16"])
     prev_close = float(item["f18"])
