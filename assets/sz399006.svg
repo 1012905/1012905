@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210">
+  <rect x="1" y="1" width="418" height="208" rx="10" fill="#ffffff" stroke="#e1e4e8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="4" height="208" rx="2" fill="#2ea44f"/>
+  <text x="16" y="27" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1f2328">创业板指</text>
+  <text x="16" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">指数: 399006　最近收盘 · 红涨绿跌</text>
+  <text x="404" y="43" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#8c959f">数据：东方财富 · 仅供参考</text>
+  <text x="16" y="82" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#1f2328">2,316.96</text>
+  <text x="182" y="82" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2ea44f">▼ 22.35 (-0.96%)</text>
+  <rect x="16" y="110" width="388" height="6" rx="3" fill="#eaeef2"/>
+  <line x1="395.2" y1="104" x2="395.2" y2="122" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="284.9" cy="113" r="5.5" fill="#2ea44f" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="16" y="135" font-size="9" fill="#6e7781">2,262.48</text>
+  <text x="404" y="135" text-anchor="end" font-size="9" fill="#6e7781">2,341.09</text>
+  <text x="16" y="162" font-size="9" fill="#57606a">高</text><text x="16" y="182" font-size="12" font-weight="600" fill="#1f2328">2,341.09</text><text x="118" y="162" font-size="9" fill="#57606a">低</text><text x="118" y="182" font-size="12" font-weight="600" fill="#1f2328">2,262.48</text><text x="220" y="162" font-size="9" fill="#57606a">开</text><text x="220" y="182" font-size="12" font-weight="600" fill="#1f2328">2,274.20</text><text x="322" y="162" font-size="9" fill="#57606a">成交量</text><text x="322" y="182" font-size="12" font-weight="600" fill="#1f2328">1.74亿</text>
+</svg>
