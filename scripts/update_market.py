@@ -292,9 +292,9 @@ def main() -> int:
         names.append(item["f14"])
 
     changed = False
-    changed |= replace_block(root / "README-zh.md", build_block(slugs, names, stamp, "zh"))
+    changed |= replace_block(root / "README.md", build_block(slugs, names, stamp, "zh"))
     changed |= replace_block(
-        root / "README.md",
+        root / "README-en.md",
         build_block(slugs, [EN_NAMES.get(n, n) for n in names], stamp, "en"),
     )
     print(f"[ok] market cards refreshed via {source}" if changed else "[ok] no changes")

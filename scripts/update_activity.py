@@ -114,8 +114,8 @@ def main() -> int:
     )
 
     changed = False
-    changed |= replace_activity_image(root / "README-zh.md", "assets/activity.svg")
-    changed |= replace_activity_image(root / "README.md", "assets/activity-en.svg")
+    changed |= replace_activity_image(root / "README.md", "assets/activity.svg")
+    changed |= replace_activity_image(root / "README-en.md", "assets/activity-en.svg")
     print(f"[ok] activity chart from {len(events)} events" if changed else "[ok] no changes")
     return 0
 
