@@ -24,6 +24,11 @@ jobs:
       - name: Fetch latest quotes and update READMEs
         run: python scripts/update_market.py
 
+      - name: Refresh local GitHub activity chart
+        run: python scripts/update_activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit snapshot
         run: |
           git config user.name "github-actions[bot]"
