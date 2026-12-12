@@ -496,6 +496,39 @@ fn market_svg(q: &Quote, lang: &str) -> String {
     )
 }
 
+fn legend_svg(group: &str, lang: &str) -> String {
+    let zh = lang == "zh";
+    let (title, big, line1, line2, accent) = if group == "a" {
+        if zh {
+            ("A 股", "3 大指数", "红涨绿跌", "每个交易日收盘后更新", "#e74c3c")
+        } else {
+            ("A-shares", "3 indices", "Red up / green down", "Updated after each close", "#e74c3c")
+        }
+    } else if zh {
+        ("美股", "3 大指数", "绿涨红跌", "每个交易日收盘后更新", "#2ea44f")
+    } else {
+        ("US markets", "3 indices", "Green up / red down", "Updated after each close", "#2ea44f")
+    };
+    format!(
+        r##"<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <rect x="6" y="6" width="428" height="208" rx="16" fill="#ffffff" stroke="#e6e9ee" stroke-width="1.5"/>
+  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="{accent}"/>
+  <text x="26" y="42" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{title}</text>
+  <text x="26" y="92" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="{accent}">{big}</text>
+  <text x="26" y="128" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">{line1}</text>
+  <text x="26" y="152" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">{line2}</text>
+  <circle cx="390" cy="100" r="34" fill="{accent}" opacity="0.08"/>
+  <circle cx="390" cy="100" r="18" fill="none" stroke="{accent}" stroke-width="2" opacity="0.35"/>
+</svg>
+"##,
+        accent = accent,
+        title = esc(title),
+        big = esc(big),
+        line1 = esc(line1),
+        line2 = esc(line2)
+    )
+}
+
 fn market_block(quotes: &[Quote], lang: &str) -> String {
     let zh = lang == "zh";
     let suffix = if zh { "" } else { "-en" };
@@ -506,10 +539,14 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
             .position(|s| *s == secid(q))
             .unwrap_or(99)
     });
-    let items: Vec<(String, String)> = sorted
+    let mut items: Vec<(String, String)> = sorted
         .iter()
         .map(|q| (slug_of(q), if zh { q.name.clone() } else { en_name(&q.name).to_string() }))
         .collect();
+    let mut cn_items = items.drain(..3.min(items.len())).collect::<Vec<_>>();
+    cn_items.push(("legend-a".into(), if zh { "A 股说明".into() } else { "A-share legend".into() }));
+    let mut us_items = items;
+    us_items.push(("legend-us".into(), if zh { "美股说明".into() } else { "US legend".into() }));
     let grid = |part: &[(String, String)]| -> String {
         part.chunks(2)
             .map(|chunk| {
@@ -517,7 +554,7 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
                     .iter()
                     .map(|(slug, name)| {
                         format!(
-                            r#"<img src="assets/cards/{slug}{suffix}.svg" alt="{}" width="48%">"#,
+                            r#"<img src="assets/cards-v3/{slug}{suffix}.svg" alt="{}" width="48%">"#,
                             esc(name),
                             slug = slug,
                             suffix = suffix
@@ -530,8 +567,8 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
             .collect::<Vec<_>>()
             .join("\n\n")
     };
-    let cn = grid(&items[..3.min(items.len())]);
-    let us = grid(&items[3.min(items.len())..]);
+    let cn = grid(&cn_items);
+    let us = grid(&us_items);
     let (h1, h2, note) = if zh {
         (
             "### 🇨🇳 A 股",
@@ -701,12 +738,16 @@ fn main() {
 
     match fetch_market() {
         Ok((quotes, source)) => {
-            let cards = root.join("assets/cards");
+            let cards = root.join("assets/cards-v3");
             let _ = fs::create_dir_all(&cards);
             for q in &quotes {
                 let slug = slug_of(q);
                 let _ = fs::write(cards.join(format!("{}.svg", slug)), market_svg(q, "zh"));
                 let _ = fs::write(cards.join(format!("{}-en.svg", slug)), market_svg(q, "en"));
+            }
+            for (slug, group) in [("legend-a", "a"), ("legend-us", "us")] {
+                let _ = fs::write(cards.join(format!("{}.svg", slug)), legend_svg(group, "zh"));
+                let _ = fs::write(cards.join(format!("{}-en.svg", slug)), legend_svg(group, "en"));
             }
             replace_market(&root.join("README.md"), &market_block(&quotes, "zh"));
             replace_market(&root.join("README-en.md"), &market_block(&quotes, "en"));

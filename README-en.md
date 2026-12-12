@@ -41,6 +41,9 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 <p align="center">
   <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="300" alt="Yuzu"></a>
   <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="300" alt="Momoi"></a>
+</p>
+
+<p align="center">
   <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="300" alt="Midori"></a>
   <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="300" alt="Arisu"></a>
 </p>
@@ -57,15 +60,15 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 <!-- MARKET:START -->
 ### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399006-en.svg" alt="ChiNext" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="48%"> <img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="48%"></p>
 
 ### 🇺🇸 US markets
 
-<p align="center"><img src="assets/cards/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="48%"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="48%"></p>
 
 > Snapshot: last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->

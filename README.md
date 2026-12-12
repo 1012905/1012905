@@ -41,6 +41,9 @@
 <p align="center">
   <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="300" alt="Yuzu"></a>
   <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="300" alt="Momoi"></a>
+</p>
+
+<p align="center">
   <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="300" alt="Midori"></a>
   <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="300" alt="Arisu"></a>
 </p>
@@ -57,15 +60,15 @@
 <!-- MARKET:START -->
 ### 🇨🇳 A 股
 
-<p align="center"><img src="assets/cards/sh000001.svg" alt="上证指数" width="48%"> <img src="assets/cards/sz399001.svg" alt="深证成指" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001.svg" alt="上证指数" width="48%"> <img src="assets/cards-v3/sz399001.svg" alt="深证成指" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399006.svg" alt="创业板指" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sz399006.svg" alt="创业板指" width="48%"> <img src="assets/cards-v3/legend-a.svg" alt="A 股说明" width="48%"></p>
 
 ### 🇺🇸 美股
 
-<p align="center"><img src="assets/cards/nasdaq.svg" alt="纳斯达克" width="48%"> <img src="assets/cards/dowjones.svg" alt="道琼斯" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq.svg" alt="纳斯达克" width="48%"> <img src="assets/cards-v3/dowjones.svg" alt="道琼斯" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sp500.svg" alt="标普500" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sp500.svg" alt="标普500" width="48%"> <img src="assets/cards-v3/legend-us.svg" alt="美股说明" width="48%"></p>
 
 > 数据抓取：周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
