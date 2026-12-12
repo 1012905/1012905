@@ -15,7 +15,7 @@
 
 ## 🚀 Currently building
 
-[![Project card](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&border_color=f3c9d6)](https://github.com/1012905/DeepSeek-Reasonix-rs)
+[![Project card](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&theme=buefy)](https://github.com/1012905/DeepSeek-Reasonix-rs)
 
 A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-compatible models across desktop, terminal/TUI, browser and editor (ACP). Stars, issues and discussions are welcome.
 
@@ -23,9 +23,9 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 
 [![1012905's GitHub activity graph](assets/activity-en.svg)](https://github.com/1012905)
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&icon_color=e25555&border_color=f3c9d6)](https://github.com/1012905)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=buefy)](https://github.com/1012905)
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&border_color=f3c9d6)](https://github.com/1012905)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&theme=buefy)](https://github.com/1012905)
 
 ## 🎮 Blue Archive
 

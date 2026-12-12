@@ -62,20 +62,20 @@ def activity_svg(counts: list[int], dates: list[str], lang: str) -> str:
         y = bottom - h
         bars.append(
             f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{max(h, 1):.1f}" '
-            f'rx="2" fill="#1b2223" opacity="{0.35 + 0.55 * count / max_count:.2f}"/>'
+            f'rx="2" fill="#4c71f2" opacity="{0.28 + 0.52 * count / max_count:.2f}"/>'
         )
         points.append((x + bw / 2, y))
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180">
-  <rect x="1" y="1" width="618" height="178" rx="12" fill="#fee1f1" stroke="#f3c9d6" stroke-width="1.5"/>
-  <text x="24" y="34" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#1b2223">{title}</text>
-  <text x="24" y="54" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="11" fill="#7a5b66">{subtitle}</text>
-  <text x="596" y="34" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#7a5b66">max {max_count}</text>
+  <rect x="1" y="1" width="618" height="178" rx="12" fill="#ffffff" stroke="#e4e2e2" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#2f80ed">{title}</text>
+  <text x="24" y="54" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="11" fill="#333333">{subtitle}</text>
+  <text x="596" y="34" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#333333">max {max_count}</text>
   {''.join(bars)}
-  <polyline points="{line}" fill="none" stroke="#6be6ff" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
-  {''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="#fdff94" stroke="#1b2223" stroke-width="0.8"/>' for x, y in points if True)}
-  <text x="{left}" y="166" font-family="system-ui, sans-serif" font-size="10" fill="#7a5b66">{dates[0][5:]}</text>
-  <text x="{right}" y="166" text-anchor="end" font-family="system-ui, sans-serif" font-size="10" fill="#7a5b66">{dates[-1][5:]}</text>
+  <polyline points="{line}" fill="none" stroke="#4c71f2" stroke-width="2" stroke-linejoin="round" opacity="0.9"/>
+  {''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="#4c71f2" stroke="#ffffff" stroke-width="1"/>' for x, y in points if True)}
+  <text x="{left}" y="166" font-family="system-ui, sans-serif" font-size="10" fill="#333333">{dates[0][5:]}</text>
+  <text x="{right}" y="166" text-anchor="end" font-family="system-ui, sans-serif" font-size="10" fill="#333333">{dates[-1][5:]}</text>
 </svg>
 '''
 

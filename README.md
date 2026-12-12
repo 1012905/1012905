@@ -15,7 +15,7 @@
 
 ## 🚀 目前在做
 
-[![项目卡片](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&border_color=f3c9d6)](https://github.com/1012905/DeepSeek-Reasonix-rs)
+[![项目卡片](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&theme=buefy)](https://github.com/1012905/DeepSeek-Reasonix-rs)
 
 用 Rust 写的本地优先 AI 编程助手，支持 DeepSeek 和 OpenAI 兼容模型，可以在桌面端、终端 TUI、浏览器和编辑器（ACP）中使用。欢迎 star、提 issue，也欢迎一起交流。
 
@@ -23,9 +23,9 @@
 
 [![1012905 的 GitHub 活动图](assets/activity.svg)](https://github.com/1012905)
 
-[![GitHub 统计](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&icon_color=e25555&border_color=f3c9d6)](https://github.com/1012905)
+[![GitHub 统计](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&theme=buefy)](https://github.com/1012905)
 
-[![常用语言](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&bg_color=fee1f1&title_color=1b2223&text_color=5c4a52&border_color=f3c9d6)](https://github.com/1012905)
+[![常用语言](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&theme=buefy)](https://github.com/1012905)
 
 ## 🎮 蔚蓝档案
 
