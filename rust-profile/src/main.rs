@@ -117,7 +117,7 @@ fn langs_svg(langs: &[(String, u64, f64)], lang: &str) -> String {
     let mut body = String::new();
     for (i, (name, _bytes, pct)) in langs.iter().enumerate() {
         let y = 82 + i * 34;
-        let width = (pct / 100.0 * 300.0).max(2.0);
+        let width = (pct * 300.0).max(2.0);
         body.push_str(&format!(
             r##"<text x="24" y="{}" font-family="system-ui, sans-serif" font-size="12" fill="#333333">{}</text><text x="396" y="{}" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#57606a">{:.1}%</text><rect x="24" y="{}" width="300" height="7" rx="3.5" fill="#eef0f3"/><rect x="24" y="{}" width="{:.1}" height="7" rx="3.5" fill="{}"/>"##,
             y,
