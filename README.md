@@ -46,13 +46,21 @@ Stars, issues and discussions are all welcome. If you're also into coding or ACG
 <!-- MARKET:START -->
 #### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/sh000001-en.svg" alt="Shanghai Composite" title="Shanghai Composite" width="31%">&nbsp;&nbsp;<img src="assets/sz399001-en.svg" alt="Shenzhen Component" title="Shenzhen Component" width="31%">&nbsp;&nbsp;<img src="assets/sz399006-en.svg" alt="ChiNext" title="ChiNext" width="31%"></p>
+<p align="center"><img src="assets/sh000001-en.svg" alt="Shanghai Composite" width="80%"></p>
+
+<p align="center"><img src="assets/sz399001-en.svg" alt="Shenzhen Component" width="80%"></p>
+
+<p align="center"><img src="assets/sz399006-en.svg" alt="ChiNext" width="80%"></p>
 
 #### 🇺🇸 US markets
 
-<p align="center"><img src="assets/nasdaq-en.svg" alt="Nasdaq Composite" title="Nasdaq Composite" width="31%">&nbsp;&nbsp;<img src="assets/dowjones-en.svg" alt="Dow Jones" title="Dow Jones" width="31%">&nbsp;&nbsp;<img src="assets/sp500-en.svg" alt="S&amp;P 500" title="S&amp;P 500" width="31%"></p>
+<p align="center"><img src="assets/nasdaq-en.svg" alt="Nasdaq Composite" width="80%"></p>
 
-> Snapshot: 2026-12-12 23:22 (UTC+8) · Last close on weekends/holidays · For information only, not investment advice
+<p align="center"><img src="assets/dowjones-en.svg" alt="Dow Jones" width="80%"></p>
+
+<p align="center"><img src="assets/sp500-en.svg" alt="S&amp;P 500" width="80%"></p>
+
+> Snapshot: 2026-12-12 23:27 (UTC+8) · Last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->
 
 [![Up](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)

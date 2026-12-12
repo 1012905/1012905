@@ -48,13 +48,21 @@
 <!-- MARKET:START -->
 #### 🇨🇳 A 股
 
-<p align="center"><img src="assets/sh000001.svg" alt="上证指数" title="上证指数" width="31%">&nbsp;&nbsp;<img src="assets/sz399001.svg" alt="深证成指" title="深证成指" width="31%">&nbsp;&nbsp;<img src="assets/sz399006.svg" alt="创业板指" title="创业板指" width="31%"></p>
+<p align="center"><img src="assets/sh000001.svg" alt="上证指数" width="80%"></p>
+
+<p align="center"><img src="assets/sz399001.svg" alt="深证成指" width="80%"></p>
+
+<p align="center"><img src="assets/sz399006.svg" alt="创业板指" width="80%"></p>
 
 #### 🇺🇸 美股
 
-<p align="center"><img src="assets/nasdaq.svg" alt="纳斯达克" title="纳斯达克" width="31%">&nbsp;&nbsp;<img src="assets/dowjones.svg" alt="道琼斯" title="道琼斯" width="31%">&nbsp;&nbsp;<img src="assets/sp500.svg" alt="标普500" title="标普500" width="31%"></p>
+<p align="center"><img src="assets/nasdaq.svg" alt="纳斯达克" width="80%"></p>
 
-> 数据抓取：2026-12-12 23:22（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
+<p align="center"><img src="assets/dowjones.svg" alt="道琼斯" width="80%"></p>
+
+<p align="center"><img src="assets/sp500.svg" alt="标普500" width="80%"></p>
+
+> 数据抓取：2026-12-12 23:27（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
 
 [![涨](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)

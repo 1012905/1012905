@@ -1,15 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210">
-  <rect x="1" y="1" width="418" height="208" rx="10" fill="#ffffff" stroke="#e1e4e8" stroke-width="1.5"/>
-  <rect x="1" y="1" width="4" height="208" rx="2" fill="#e74c3c"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170">
+  <defs>
+    <linearGradient id="shine-nasdaq" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e74c3c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#e74c3c" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#e74c3c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .accent { animation: glow 3.2s ease-in-out infinite; }
+    .shine { animation: sweep 7s linear infinite; }
+    @keyframes glow { 0%,100% { opacity:.35 } 50% { opacity:.85 } }
+    @keyframes sweep { 0% { transform:translateX(-110px) } 100% { transform:translateX(440px) } }
+  </style>
+  <rect x="1" y="1" width="418" height="168" rx="10" fill="#ffffff" stroke="#e1e4e8" stroke-width="1.5"/>
+  <rect class="shine" x="0" y="1" width="90" height="168" fill="url(#shine-nasdaq)" opacity="0.5"/>
+  <rect class="accent" x="1" y="1" width="4" height="168" rx="2" fill="#e74c3c"/>
   <text x="16" y="27" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1f2328">Nasdaq Composite</text>
   <text x="16" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">Index: NDX　Last close · red up / green down</text>
   <text x="404" y="43" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#8c959f">Data: 东方财富 · info only</text>
-  <text x="16" y="82" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#1f2328">23,587.96</text>
-  <text x="182" y="82" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#e74c3c">▲ 253.62 (+1.09%)</text>
-  <rect x="16" y="110" width="388" height="6" rx="3" fill="#eaeef2"/>
-  <line x1="65.7" y1="104" x2="65.7" y2="122" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="289.7" cy="113" r="5.5" fill="#e74c3c" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="16" y="135" font-size="9" fill="#6e7781">23,278.07</text>
-  <text x="404" y="135" text-anchor="end" font-size="9" fill="#6e7781">23,717.38</text>
-  <text x="16" y="162" font-size="9" fill="#57606a">High</text><text x="16" y="182" font-size="12" font-weight="600" fill="#1f2328">23,717.38</text><text x="118" y="162" font-size="9" fill="#57606a">Low</text><text x="118" y="182" font-size="12" font-weight="600" fill="#1f2328">23,278.07</text><text x="220" y="162" font-size="9" fill="#57606a">Open</text><text x="220" y="182" font-size="12" font-weight="600" fill="#1f2328">23,358.51</text><text x="322" y="162" font-size="9" fill="#57606a">Volume</text><text x="322" y="182" font-size="12" font-weight="600" fill="#1f2328">97.33亿</text>
+  <text x="16" y="78" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#1f2328">23,587.96</text>
+  <text x="182" y="78" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#e74c3c">▲ 253.62 (+1.09%)</text>
+  <rect x="16" y="104" width="388" height="6" rx="3" fill="#eaeef2"/>
+  <line x1="65.7" y1="98" x2="65.7" y2="116" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="289.7" cy="107" r="5.5" fill="#e74c3c" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="16" y="129" font-size="9" fill="#6e7781">23,278.07</text>
+  <text x="404" y="129" text-anchor="end" font-size="9" fill="#6e7781">23,717.38</text>
 </svg>
