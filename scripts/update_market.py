@@ -178,52 +178,61 @@ def svg_card(item: dict, lang: str) -> str:
     color, arrow = trend(pct)
     high = float(item["f15"])
     low = float(item["f16"])
-    open_price = float(item["f17"])
     prev_close = float(item["f18"])
-    volume = fmt_volume(item["f5"])
     source = html.escape(str(item.get("_source", "")))
 
+    tint = "#fff4f3" if pct > 0 else "#f2fbf6" if pct < 0 else "#f7f8fa"
     bar_low = min(low, prev_close)
     bar_high = max(high, prev_close)
     span = max(bar_high - bar_low, 0.01)
-    left, right = 16, 404
+    left, right = 312, 592
     close_x = left + (price - bar_low) / span * (right - left)
     prev_x = left + (prev_close - bar_low) / span * (right - left)
-    bar_y = 104
+    bar_y = 100
 
     code_label = "指数" if zh else "Index"
     note = "最近收盘 · 红涨绿跌" if zh else "Last close · red up / green down"
+    range_label = "日内区间" if zh else "Day range"
     footer = f"数据：{source} · 仅供参考" if zh else f"Data: {source} · info only"
     pct_text = f"{arrow} {fmt_price(abs(change))} ({pct:+.2f}%)"
     slug = SLUGS.get(secid_of(item), "index")
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180">
   <defs>
+    <linearGradient id="bg-{slug}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="{tint}"/>
+    </linearGradient>
     <linearGradient id="shine-{slug}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="{color}" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="{color}" stop-opacity="0.16"/>
+      <stop offset="0.5" stop-color="{color}" stop-opacity="0.14"/>
       <stop offset="1" stop-color="{color}" stop-opacity="0"/>
     </linearGradient>
+    <filter id="shadow-{slug}" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1f2328" flood-opacity="0.07"/>
+    </filter>
   </defs>
   <style>
     .accent {{ animation: glow 3.2s ease-in-out infinite; }}
     .shine {{ animation: sweep 7s linear infinite; }}
     @keyframes glow {{ 0%,100% {{ opacity:.35 }} 50% {{ opacity:.85 }} }}
-    @keyframes sweep {{ 0% {{ transform:translateX(-110px) }} 100% {{ transform:translateX(440px) }} }}
+    @keyframes sweep {{ 0% {{ transform:translateX(-130px) }} 100% {{ transform:translateX(640px) }} }}
   </style>
-  <rect x="1" y="1" width="418" height="168" rx="10" fill="#ffffff" stroke="#e1e4e8" stroke-width="1.5"/>
-  <rect class="shine" x="0" y="1" width="90" height="168" fill="url(#shine-{slug})" opacity="0.5"/>
-  <rect class="accent" x="1" y="1" width="4" height="168" rx="2" fill="{color}"/>
-  <text x="16" y="27" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#1f2328">{safe_name}</text>
-  <text x="16" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">{code_label}: {code}　{note}</text>
-  <text x="404" y="43" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#8c959f">{footer}</text>
-  <text x="16" y="78" font-family="system-ui, sans-serif" font-size="25" font-weight="700" fill="#1f2328">{fmt_price(price)}</text>
-  <text x="182" y="78" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="{color}">{pct_text}</text>
-  <rect x="{left}" y="{bar_y}" width="{right - left}" height="6" rx="3" fill="#eaeef2"/>
-  <line x1="{prev_x:.1f}" y1="{bar_y - 6}" x2="{prev_x:.1f}" y2="{bar_y + 12}" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="{close_x:.1f}" cy="{bar_y + 3}" r="5.5" fill="{color}" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="{left}" y="{bar_y + 25}" font-size="9" fill="#6e7781">{fmt_price(low)}</text>
-  <text x="{right}" y="{bar_y + 25}" text-anchor="end" font-size="9" fill="#6e7781">{fmt_price(high)}</text>
+  <rect x="6" y="6" width="608" height="168" rx="16" fill="url(#bg-{slug})" stroke="#e6e9ee" stroke-width="1.5" filter="url(#shadow-{slug})"/>
+  <rect class="shine" x="0" y="6" width="100" height="168" fill="url(#shine-{slug})" opacity="0.45"/>
+  <rect class="accent" x="6" y="6" width="5" height="168" rx="2.5" fill="{color}"/>
+  <text x="28" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{safe_name}</text>
+  <text x="28" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6e7781">{code_label}: {code}　·　{note}</text>
+  <text x="28" y="100" font-family="system-ui, sans-serif" font-size="36" font-weight="700" fill="#1f2328">{fmt_price(price)}</text>
+  <rect x="28" y="110" width="176" height="26" rx="13" fill="{tint}" stroke="{color}" stroke-opacity="0.28"/>
+  <text x="40" y="128" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="{color}">{pct_text}</text>
+  <text x="312" y="82" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6e7781">{range_label}</text>
+  <rect x="{left}" y="{bar_y}" width="{right - left}" height="8" rx="4" fill="#e9edf2"/>
+  <line x1="{prev_x:.1f}" y1="{bar_y - 7}" x2="{prev_x:.1f}" y2="{bar_y + 15}" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="{close_x:.1f}" cy="{bar_y + 4}" r="6" fill="{color}" stroke="#ffffff" stroke-width="2"/>
+  <text x="{left}" y="{bar_y + 30}" font-family="system-ui, sans-serif" font-size="10" fill="#6e7781">{fmt_price(low)}</text>
+  <text x="{right}" y="{bar_y + 30}" text-anchor="end" font-family="system-ui, sans-serif" font-size="10" fill="#6e7781">{fmt_price(high)}</text>
+  <text x="592" y="160" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">{footer}</text>
 </svg>
 '''
 
@@ -234,7 +243,7 @@ def build_block(slugs: list[str], names: list[str], stamp: str, lang: str) -> st
     def row(items: list[tuple[str, str]]) -> str:
         return "\n\n".join(
             f'<p align="center">'
-            f'<img src="assets/{slug}{suffix}.svg" alt="{html.escape(str(name))}" width="80%">'
+            f'<img src="assets/cards/{slug}{suffix}.svg" alt="{html.escape(str(name))}" width="80%">'
             f'</p>'
             for slug, name in items
         )
@@ -279,8 +288,8 @@ def main() -> int:
     quotes.sort(key=lambda q: SECIDS.index(secid_of(q)))
     stamp = (datetime.now(timezone.utc) + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M")
     root = Path(__file__).resolve().parent.parent
-    assets = root / "assets"
-    assets.mkdir(exist_ok=True)
+    assets = root / "assets" / "cards"
+    assets.mkdir(parents=True, exist_ok=True)
 
     slugs: list[str] = []
     names: list[str] = []

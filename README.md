@@ -15,17 +15,17 @@
 
 ## 🚀 目前在做
 
-[![项目卡片](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&theme=buefy)](https://github.com/1012905/DeepSeek-Reasonix-rs)
+[![项目卡片](https://github-stats-extended.vercel.app/api/pin?username=1012905&repo=1012905%2FDeepSeek-Reasonix-rs&description_lines_count=2&theme=buefy&locale=cn)](https://github.com/1012905/DeepSeek-Reasonix-rs)
 
 用 Rust 写的本地优先 AI 编程助手，支持 DeepSeek 和 OpenAI 兼容模型，可以在桌面端、终端 TUI、浏览器和编辑器（ACP）中使用。欢迎 star、提 issue，也欢迎一起交流。
 
 ## 📊 GitHub 数据
 
-[![1012905 的 GitHub 活动图](assets/activity.svg)](https://github.com/1012905)
+[![1012905 的 GitHub 活动图](assets/activity-v2.svg)](https://github.com/1012905)
 
-[![GitHub 统计](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&hide_rank=true&theme=buefy)](https://github.com/1012905)
+[![GitHub 统计](https://github-stats-extended.vercel.app/api?username=1012905&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&include_all_commits=true&hide_rank=true&theme=buefy&locale=cn)](https://github.com/1012905)
 
-[![常用语言](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&theme=buefy)](https://github.com/1012905)
+[![常用语言](https://github-stats-extended.vercel.app/api/top-langs?username=1012905&langs_count=8&theme=buefy&locale=cn)](https://github.com/1012905)
 
 ## 🎮 蔚蓝档案
 
@@ -38,10 +38,10 @@
 <p align="center">🩵 阿洛娜 / Arona</p>
 
 <p align="center">
-  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" width="120" alt="Yuzu"></a>
-  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" width="120" alt="Momoi"></a>
-  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" width="120" alt="Midori"></a>
-  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" width="120" alt="Arisu"></a>
+  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="220" alt="Yuzu"></a>
+  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="220" alt="Momoi"></a>
+  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="220" alt="Midori"></a>
+  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="220" alt="Arisu"></a>
 </p>
 
 <p align="center">🕹️ 游戏开发部：花冈柚子 · 才羽桃 · 才羽绿 · 天童爱丽丝</p>
@@ -56,21 +56,21 @@
 <!-- MARKET:START -->
 #### 🇨🇳 A 股
 
-<p align="center"><img src="assets/sh000001.svg" alt="上证指数" width="80%"></p>
+<p align="center"><img src="assets/cards/sh000001.svg" alt="上证指数" width="80%"></p>
 
-<p align="center"><img src="assets/sz399001.svg" alt="深证成指" width="80%"></p>
+<p align="center"><img src="assets/cards/sz399001.svg" alt="深证成指" width="80%"></p>
 
-<p align="center"><img src="assets/sz399006.svg" alt="创业板指" width="80%"></p>
+<p align="center"><img src="assets/cards/sz399006.svg" alt="创业板指" width="80%"></p>
 
 #### 🇺🇸 美股
 
-<p align="center"><img src="assets/nasdaq.svg" alt="纳斯达克" width="80%"></p>
+<p align="center"><img src="assets/cards/nasdaq.svg" alt="纳斯达克" width="80%"></p>
 
-<p align="center"><img src="assets/dowjones.svg" alt="道琼斯" width="80%"></p>
+<p align="center"><img src="assets/cards/dowjones.svg" alt="道琼斯" width="80%"></p>
 
-<p align="center"><img src="assets/sp500.svg" alt="标普500" width="80%"></p>
+<p align="center"><img src="assets/cards/sp500.svg" alt="标普500" width="80%"></p>
 
-> 数据抓取：2026-12-12 23:54（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
+> 数据抓取：2026-12-13 00:03（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
 
 [![涨](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)

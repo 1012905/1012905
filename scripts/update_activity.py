@@ -68,7 +68,7 @@ def activity_svg(counts: list[int], dates: list[str], lang: str) -> str:
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180">
   <rect x="1" y="1" width="618" height="178" rx="12" fill="#ffffff" stroke="#e4e2e2" stroke-width="1.5"/>
-  <text x="24" y="34" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#2f80ed">{title}</text>
+  <text x="24" y="34" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#4c71f2">{title}</text>
   <text x="24" y="54" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="11" fill="#333333">{subtitle}</text>
   <text x="596" y="34" text-anchor="end" font-family="system-ui, sans-serif" font-size="11" fill="#333333">max {max_count}</text>
   {''.join(bars)}
@@ -83,7 +83,7 @@ def activity_svg(counts: list[int], dates: list[str], lang: str) -> str:
 def replace_activity_image(path: Path, src: str) -> bool:
     text = path.read_text(encoding="utf-8")
     pattern = re.compile(
-        r"\[!\[([^\]]*)\]\(https://github-readme-activity-graph\.vercel\.app/graph\?[^\)]*\)\]\(https://github\.com/1012905\)"
+        r"\[!\[([^\]]*)\]\((?:https://github-readme-activity-graph\.vercel\.app/graph\?[^\)]*|assets/activity(?:-en)?(?:-v2)?\.svg)\)\]\(https://github\.com/1012905\)"
     )
     updated, n = pattern.subn(lambda m: f"[![{m.group(1)}]({src})](https://github.com/1012905)", text)
     if n == 0 or updated == text:
@@ -106,16 +106,16 @@ def main() -> int:
     root = Path(__file__).resolve().parent.parent
     assets = root / "assets"
     assets.mkdir(exist_ok=True)
-    (assets / "activity.svg").write_text(
+    (assets / "activity-v2.svg").write_text(
         activity_svg(counts, dates, "zh"), encoding="utf-8", newline="\n"
     )
-    (assets / "activity-en.svg").write_text(
+    (assets / "activity-en-v2.svg").write_text(
         activity_svg(counts, dates, "en"), encoding="utf-8", newline="\n"
     )
 
     changed = False
-    changed |= replace_activity_image(root / "README.md", "assets/activity.svg")
-    changed |= replace_activity_image(root / "README-en.md", "assets/activity-en.svg")
+    changed |= replace_activity_image(root / "README.md", "assets/activity-v2.svg")
+    changed |= replace_activity_image(root / "README-en.md", "assets/activity-en-v2.svg")
     print(f"[ok] activity chart from {len(events)} events" if changed else "[ok] no changes")
     return 0
 
