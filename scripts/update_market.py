@@ -186,22 +186,33 @@ def svg_card(item: dict, lang: str) -> str:
     source = html.escape(str(item.get("_source", "")))
 
     tint = "#fff4f3" if pct > 0 else "#f2fbf6" if pct < 0 else "#f7f8fa"
+    open_price = float(item["f17"])
+    volume = fmt_volume(item["f5"])
     bar_low = min(low, prev_close)
     bar_high = max(high, prev_close)
     span = max(bar_high - bar_low, 0.01)
-    left, right = 312, 592
+    left, right = 222, 414
     close_x = left + (price - bar_low) / span * (right - left)
     prev_x = left + (prev_close - bar_low) / span * (right - left)
-    bar_y = 100
+    bar_y = 94
 
     code_label = "指数" if zh else "Index"
-    note = "最近收盘 · 红涨绿跌" if zh else "Last close · red up / green down"
+    note = "最近收盘 · 红涨绿跌" if zh else "Last close"
     range_label = "日内区间" if zh else "Day range"
-    footer = f"数据：{source} · 仅供参考" if zh else f"Data: {source} · info only"
+    footer = f"{source} · 仅供参考" if zh else f"{source} · info only"
     pct_text = f"{arrow} {fmt_price(abs(change))} ({pct:+.2f}%)"
     slug = SLUGS.get(secid_of(item), "index")
+    stat_labels = ("高", "低", "开", "量") if zh else ("High", "Low", "Open", "Vol")
+    stat_values = (fmt_price(high), fmt_price(low), fmt_price(open_price), volume)
+    stats = "".join(
+        f'<text x="{x}" y="166" font-family="system-ui, \'Microsoft YaHei\', sans-serif" '
+        f'font-size="9" fill="#8c959f">{label}</text>'
+        f'<text x="{x}" y="186" font-family="system-ui, sans-serif" '
+        f'font-size="12" font-weight="600" fill="#1f2328">{value}</text>'
+        for x, label, value in zip((26, 128, 230, 332), stat_labels, stat_values)
+    )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
     <linearGradient id="bg-{slug}" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
@@ -209,7 +220,7 @@ def svg_card(item: dict, lang: str) -> str:
     </linearGradient>
     <linearGradient id="shine-{slug}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="{color}" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="{color}" stop-opacity="0.14"/>
+      <stop offset="0.5" stop-color="{color}" stop-opacity="0.12"/>
       <stop offset="1" stop-color="{color}" stop-opacity="0"/>
     </linearGradient>
     <filter id="shadow-{slug}" x="-10%" y="-10%" width="120%" height="130%">
@@ -220,23 +231,25 @@ def svg_card(item: dict, lang: str) -> str:
     .accent {{ animation: glow 3.2s ease-in-out infinite; }}
     .shine {{ animation: sweep 7s linear infinite; }}
     @keyframes glow {{ 0%,100% {{ opacity:.35 }} 50% {{ opacity:.85 }} }}
-    @keyframes sweep {{ 0% {{ transform:translateX(-130px) }} 100% {{ transform:translateX(640px) }} }}
+    @keyframes sweep {{ 0% {{ transform:translateX(-110px) }} 100% {{ transform:translateX(460px) }} }}
   </style>
-  <rect x="6" y="6" width="608" height="168" rx="16" fill="url(#bg-{slug})" stroke="#e6e9ee" stroke-width="1.5" filter="url(#shadow-{slug})"/>
-  <rect class="shine" x="0" y="6" width="100" height="168" fill="url(#shine-{slug})" opacity="0.45"/>
-  <rect class="accent" x="6" y="6" width="5" height="168" rx="2.5" fill="{color}"/>
-  <text x="28" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{safe_name}</text>
-  <text x="28" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6e7781">{code_label}: {code}　·　{note}</text>
-  <text x="28" y="100" font-family="system-ui, sans-serif" font-size="36" font-weight="700" fill="#1f2328">{fmt_price(price)}</text>
-  <rect x="28" y="110" width="176" height="26" rx="13" fill="{tint}" stroke="{color}" stroke-opacity="0.28"/>
-  <text x="40" y="128" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="{color}">{pct_text}</text>
-  <text x="312" y="82" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#6e7781">{range_label}</text>
-  <rect x="{left}" y="{bar_y}" width="{right - left}" height="8" rx="4" fill="#e9edf2"/>
-  <line x1="{prev_x:.1f}" y1="{bar_y - 7}" x2="{prev_x:.1f}" y2="{bar_y + 15}" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="{close_x:.1f}" cy="{bar_y + 4}" r="6" fill="{color}" stroke="#ffffff" stroke-width="2"/>
-  <text x="{left}" y="{bar_y + 30}" font-family="system-ui, sans-serif" font-size="10" fill="#6e7781">{fmt_price(low)}</text>
-  <text x="{right}" y="{bar_y + 30}" text-anchor="end" font-family="system-ui, sans-serif" font-size="10" fill="#6e7781">{fmt_price(high)}</text>
-  <text x="592" y="160" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">{footer}</text>
+  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-{slug})" stroke="#e6e9ee" stroke-width="1.5" filter="url(#shadow-{slug})"/>
+  <rect class="shine" x="0" y="6" width="90" height="208" fill="url(#shine-{slug})" opacity="0.45"/>
+  <rect class="accent" x="6" y="6" width="5" height="208" rx="2.5" fill="{color}"/>
+  <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{safe_name}</text>
+  <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">{code_label}: {code}　·　{note}</text>
+  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">{footer}</text>
+  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">{fmt_price(price)}</text>
+  <rect x="26" y="113" width="160" height="26" rx="13" fill="{tint}" stroke="{color}" stroke-opacity="0.3"/>
+  <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="{color}">{pct_text}</text>
+  <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">{range_label}</text>
+  <rect x="{left}" y="{bar_y}" width="{right - left}" height="7" rx="3.5" fill="#e9edf2"/>
+  <line x1="{prev_x:.1f}" y1="{bar_y - 6}" x2="{prev_x:.1f}" y2="{bar_y + 13}" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="{close_x:.1f}" cy="{bar_y + 3.5}" r="5.5" fill="{color}" stroke="#ffffff" stroke-width="2"/>
+  <text x="{left}" y="{bar_y + 28}" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{fmt_price(low)}</text>
+  <text x="{right}" y="{bar_y + 28}" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{fmt_price(high)}</text>
+  <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
+  {stats}
 </svg>
 '''
 
@@ -244,26 +257,29 @@ def svg_card(item: dict, lang: str) -> str:
 def build_block(slugs: list[str], names: list[str], stamp: str, lang: str) -> str:
     suffix = "-en" if lang == "en" else ""
 
-    def row(items: list[tuple[str, str]]) -> str:
-        return "\n\n".join(
-            f'<p align="center">'
-            f'<img src="assets/cards/{slug}{suffix}.svg" alt="{html.escape(str(name))}" width="80%">'
-            f'</p>'
-            for slug, name in items
-        )
+    def grid(items: list[tuple[str, str]]) -> str:
+        rows = []
+        for i in range(0, len(items), 2):
+            imgs = " ".join(
+                f'<img src="assets/cards/{slug}{suffix}.svg" '
+                f'alt="{html.escape(str(name))}" width="48%">'
+                for slug, name in items[i:i + 2]
+            )
+            rows.append(f'<p align="center">{imgs}</p>')
+        return "\n\n".join(rows)
 
-    cn_rows = row(list(zip(slugs[:3], names[:3])))
-    us_rows = row(list(zip(slugs[3:6], names[3:6])))
+    cn_rows = grid(list(zip(slugs[:3], names[:3])))
+    us_rows = grid(list(zip(slugs[3:6], names[3:6])))
     parts: list[str] = []
     if lang == "zh":
-        parts += ["#### 🇨🇳 A 股", cn_rows]
-        parts += ["#### 🇺🇸 美股", us_rows]
+        parts += ["### 🇨🇳 A 股", cn_rows]
+        parts += ["### 🇺🇸 美股", us_rows]
         parts.append(
             f"> 数据抓取：{stamp}（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议"
         )
     else:
-        parts += ["#### 🇨🇳 A-shares", cn_rows]
-        parts += ["#### 🇺🇸 US markets", us_rows]
+        parts += ["### 🇨🇳 A-shares", cn_rows]
+        parts += ["### 🇺🇸 US markets", us_rows]
         parts.append(
             f"> Snapshot: {stamp} (UTC+8) · Last close on weekends/holidays · "
             "For information only, not investment advice"

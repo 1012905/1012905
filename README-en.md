@@ -55,23 +55,19 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 > A-share convention: **🔴 red = up, 🟢 green = down**. Quotes from Eastmoney, refreshed daily after market close; last close on weekends/holidays.
 
 <!-- MARKET:START -->
-#### 🇨🇳 A-shares
+### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards/sh000001-en.svg" alt="Shanghai Composite" width="80%"></p>
+<p align="center"><img src="assets/cards/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399001-en.svg" alt="Shenzhen Component" width="80%"></p>
+<p align="center"><img src="assets/cards/sz399006-en.svg" alt="ChiNext" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399006-en.svg" alt="ChiNext" width="80%"></p>
+### 🇺🇸 US markets
 
-#### 🇺🇸 US markets
+<p align="center"><img src="assets/cards/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
 
-<p align="center"><img src="assets/cards/nasdaq-en.svg" alt="Nasdaq Composite" width="80%"></p>
+<p align="center"><img src="assets/cards/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
 
-<p align="center"><img src="assets/cards/dowjones-en.svg" alt="Dow Jones" width="80%"></p>
-
-<p align="center"><img src="assets/cards/sp500-en.svg" alt="S&amp;P 500" width="80%"></p>
-
-> Snapshot: 2026-12-13 00:19 (UTC+8) · Last close on weekends/holidays · For information only, not investment advice
+> Snapshot: 2026-12-13 00:25 (UTC+8) · Last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->
 
 [![Up](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)

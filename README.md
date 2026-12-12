@@ -55,23 +55,19 @@
 > A 股规矩：**🔴 涨为红，🟢 跌为绿**。数据来自东方财富，每日收盘后自动抓取；周末/休市显示最近收盘。
 
 <!-- MARKET:START -->
-#### 🇨🇳 A 股
+### 🇨🇳 A 股
 
-<p align="center"><img src="assets/cards/sh000001.svg" alt="上证指数" width="80%"></p>
+<p align="center"><img src="assets/cards/sh000001.svg" alt="上证指数" width="48%"> <img src="assets/cards/sz399001.svg" alt="深证成指" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399001.svg" alt="深证成指" width="80%"></p>
+<p align="center"><img src="assets/cards/sz399006.svg" alt="创业板指" width="48%"></p>
 
-<p align="center"><img src="assets/cards/sz399006.svg" alt="创业板指" width="80%"></p>
+### 🇺🇸 美股
 
-#### 🇺🇸 美股
+<p align="center"><img src="assets/cards/nasdaq.svg" alt="纳斯达克" width="48%"> <img src="assets/cards/dowjones.svg" alt="道琼斯" width="48%"></p>
 
-<p align="center"><img src="assets/cards/nasdaq.svg" alt="纳斯达克" width="80%"></p>
+<p align="center"><img src="assets/cards/sp500.svg" alt="标普500" width="48%"></p>
 
-<p align="center"><img src="assets/cards/dowjones.svg" alt="道琼斯" width="80%"></p>
-
-<p align="center"><img src="assets/cards/sp500.svg" alt="标普500" width="80%"></p>
-
-> 数据抓取：2026-12-13 00:19（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
+> 数据抓取：2026-12-13 00:25（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
 
 [![涨](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)
