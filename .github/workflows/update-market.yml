@@ -16,15 +16,7 @@ jobs:
       - name: Checkout profile repo
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Fetch latest quotes and update READMEs
-        run: python scripts/update_market.py
-
-      - name: Refresh GitHub stats, languages and activity (Rust)
+      - name: Refresh quotes, GitHub stats and activity (Rust)
         run: cargo run --release --manifest-path rust-profile/Cargo.toml
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

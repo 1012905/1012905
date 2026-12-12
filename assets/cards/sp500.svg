@@ -1,39 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
-    <linearGradient id="bg-sp500" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#fff4f3"/>
-    </linearGradient>
-    <linearGradient id="shine-sp500" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#e74c3c" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#e74c3c" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#e74c3c" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="shadow-sp500" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1f2328" flood-opacity="0.07"/>
-    </filter>
+    <linearGradient id="bg-sp500" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff4f3"/></linearGradient>
+    <linearGradient id="shine-sp500" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e74c3c" stop-opacity="0"/><stop offset="0.5" stop-color="#e74c3c" stop-opacity="0.12"/><stop offset="1" stop-color="#e74c3c" stop-opacity="0"/></linearGradient>
   </defs>
-  <style>
-    .accent { animation: glow 3.2s ease-in-out infinite; }
-    .shine { animation: sweep 7s linear infinite; }
-    @keyframes glow { 0%,100% { opacity:.35 } 50% { opacity:.85 } }
-    @keyframes sweep { 0% { transform:translateX(-110px) } 100% { transform:translateX(460px) } }
-  </style>
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-sp500)" stroke="#e6e9ee" stroke-width="1.5" filter="url(#shadow-sp500)"/>
-  <rect class="shine" x="0" y="6" width="90" height="208" fill="url(#shine-sp500)" opacity="0.45"/>
-  <rect class="accent" x="6" y="6" width="5" height="208" rx="2.5" fill="#e74c3c"/>
+  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-sp500)" stroke="#e6e9ee" stroke-width="1.5"/>
+  <rect x="0" y="6" width="90" height="208" fill="url(#shine-sp500)" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-110 0" to="460 0" dur="7s" repeatCount="indefinite"/></rect>
+  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="#e74c3c" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
   <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">标普500</text>
   <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">指数: SPX　·　最近收盘 · 红涨绿跌</text>
-  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">东方财富 · 仅供参考</text>
-  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">7,066.17</text>
+  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">腾讯财经(备用) · 仅供参考</text>
+  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">7066.17</text>
   <rect x="26" y="113" width="160" height="26" rx="13" fill="#fff4f3" stroke="#e74c3c" stroke-opacity="0.3"/>
   <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#e74c3c">▲ 19.60 (+0.28%)</text>
   <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">日内区间</text>
   <rect x="222" y="94" width="192" height="7" rx="3.5" fill="#e9edf2"/>
-  <line x1="257.0" y1="88" x2="257.0" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="296.4" cy="97.5" r="5.5" fill="#e74c3c" stroke="#ffffff" stroke-width="2"/>
-  <text x="222" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">7,029.13</text>
-  <text x="414" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">7,124.74</text>
+  <line x1="222.0" y1="88" x2="222.0" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="414.0" cy="97.5" r="5.5" fill="#e74c3c" stroke="#ffffff" stroke-width="2"/>
+  <text x="222" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">7046.57</text>
+  <text x="414" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">7066.17</text>
   <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
-  <text x="26" y="166" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">高</text><text x="26" y="186" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">7,124.74</text><text x="128" y="166" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">低</text><text x="128" y="186" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">7,029.13</text><text x="230" y="166" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">开</text><text x="230" y="186" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">7,035.73</text><text x="332" y="166" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">量</text><text x="332" y="186" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1f2328">36.36亿</text>
+  <text x="26" y="166" font-size="9" fill="#8c959f">高</text><text x="26" y="186" font-size="12" font-weight="600" fill="#1f2328">7066.17</text>
+  <text x="128" y="166" font-size="9" fill="#8c959f">低</text><text x="128" y="186" font-size="12" font-weight="600" fill="#1f2328">7046.57</text>
+  <text x="230" y="166" font-size="9" fill="#8c959f">开</text><text x="230" y="186" font-size="12" font-weight="600" fill="#1f2328">7046.57</text>
+  <text x="332" y="166" font-size="9" fill="#8c959f">量</text><text x="332" y="186" font-size="12" font-weight="600" fill="#1f2328">36.38亿</text>
 </svg>

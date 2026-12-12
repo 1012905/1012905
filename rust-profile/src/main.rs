@@ -8,6 +8,33 @@ use std::path::Path;
 const USER: &str = "1012905";
 const START: &str = "<!-- GITHUB:START -->";
 const END: &str = "<!-- GITHUB:END -->";
+const MARKET_START: &str = "<!-- MARKET:START -->";
+const MARKET_END: &str = "<!-- MARKET:END -->";
+const SECIDS: [&str; 6] = ["1.000001", "0.399001", "0.399006", "100.NDX", "100.DJIA", "100.SPX"];
+const EASTMONEY_HOSTS: [&str; 4] = [
+    "https://push2.eastmoney.com",
+    "https://push2delay.eastmoney.com",
+    "https://82.push2.eastmoney.com",
+    "https://28.push2.eastmoney.com",
+];
+const EASTMONEY_PATH: &str = "/api/qt/ulist.np/get?fltt=2&invt=2&fields=f2,f3,f4,f5,f12,f13,f14,f15,f16,f17,f18&secids=1.000001,0.399001,0.399006,100.NDX,100.DJIA,100.SPX";
+const TENCENT_URL: &str = "https://qt.gtimg.cn/q=s_sh000001,s_sz399001,s_sz399006,s_usIXIC,s_usDJI,s_usINX";
+
+#[derive(Clone)]
+struct Quote {
+    name: String,
+    code: String,
+    market: i64,
+    price: f64,
+    pct: f64,
+    change: f64,
+    high: f64,
+    low: f64,
+    open: f64,
+    prev: f64,
+    volume: f64,
+    source: String,
+}
 
 fn esc(s: &str) -> String {
     s.replace('&', "&amp;")
@@ -15,14 +42,15 @@ fn esc(s: &str) -> String {
         .replace('>', "&gt;")
 }
 
-fn get(url: &str, token: Option<&str>) -> Result<Value, String> {
+fn curl_bytes(url: &str, accept: &str, token: Option<&str>) -> Result<Vec<u8>, String> {
     let mut cmd = std::process::Command::new("curl");
     cmd.args([
         "-sS",
+        "--compressed",
         "--max-time",
         "25",
         "-H",
-        "Accept: application/vnd.github+json",
+        &format!("Accept: {}", accept),
         "-H",
         "User-Agent: profile-bot/0.1",
     ]);
@@ -34,7 +62,17 @@ fn get(url: &str, token: Option<&str>) -> Result<Value, String> {
     if !out.status.success() {
         return Err(String::from_utf8_lossy(&out.stderr).to_string());
     }
-    serde_json::from_slice::<Value>(&out.stdout).map_err(|e| e.to_string())
+    Ok(out.stdout)
+}
+
+fn get(url: &str, token: Option<&str>) -> Result<Value, String> {
+    let bytes = curl_bytes(url, "application/vnd.github+json", token)?;
+    serde_json::from_slice::<Value>(&bytes).map_err(|e| e.to_string())
+}
+
+fn get_text_gbk(url: &str) -> Result<String, String> {
+    let bytes = curl_bytes(url, "*/*", None)?;
+    Ok(encoding_rs::GBK.decode(&bytes).0.into_owned())
 }
 
 fn search_count(kind: &str, token: Option<&str>) -> Option<u64> {
@@ -214,6 +252,321 @@ fn replace_block(path: &Path, block: &str) -> bool {
     true
 }
 
+fn num(v: &Value, key: &str) -> f64 {
+    match v.get(key) {
+        Some(Value::Number(n)) => n.as_f64().unwrap_or(0.0),
+        Some(Value::String(s)) => s.parse::<f64>().unwrap_or(0.0),
+        _ => 0.0,
+    }
+}
+
+fn parse_eastmoney(v: &Value, source: &str) -> Vec<Quote> {
+    let empty = Vec::new();
+    let arr = v
+        .get("data")
+        .and_then(|d| d.get("diff"))
+        .and_then(|x| x.as_array())
+        .unwrap_or(&empty);
+    arr.iter()
+        .filter_map(|x| {
+            Some(Quote {
+                name: x.get("f14")?.as_str()?.to_string(),
+                code: x.get("f12")?.as_str()?.to_string(),
+                market: x.get("f13")?.as_i64().unwrap_or(0),
+                price: num(x, "f2"),
+                pct: num(x, "f3"),
+                change: num(x, "f4"),
+                high: num(x, "f15"),
+                low: num(x, "f16"),
+                open: num(x, "f17"),
+                prev: num(x, "f18"),
+                volume: num(x, "f5"),
+                source: source.to_string(),
+            })
+        })
+        .collect()
+}
+
+fn parse_tencent(text: &str) -> Vec<Quote> {
+    let mut out = Vec::new();
+    for part in text.split(';') {
+        let Some(eq) = part.find('=') else { continue };
+        let key = part[..eq].trim().trim_start_matches("v_");
+        let body = part[eq + 1..].trim().trim_matches('"');
+        let p: Vec<&str> = body.split('~').collect();
+        if p.len() < 7 {
+            continue;
+        }
+        let (market, code) = match key {
+            "s_sh000001" => (1, "000001"),
+            "s_sz399001" => (0, "399001"),
+            "s_sz399006" => (0, "399006"),
+            "s_usIXIC" => (100, "NDX"),
+            "s_usDJI" => (100, "DJIA"),
+            "s_usINX" => (100, "SPX"),
+            _ => continue,
+        };
+        let Ok(price) = p[3].parse::<f64>() else { continue };
+        let Ok(change) = p[4].parse::<f64>() else { continue };
+        let Ok(pct) = p[5].parse::<f64>() else { continue };
+        let volume = p[6].parse::<f64>().unwrap_or(0.0);
+        let prev = price - change;
+        out.push(Quote {
+            name: p[1].to_string(),
+            code: code.to_string(),
+            market,
+            price,
+            pct,
+            change,
+            high: price.max(prev),
+            low: price.min(prev),
+            open: prev,
+            prev,
+            volume,
+            source: "腾讯财经(备用)".to_string(),
+        });
+    }
+    out
+}
+
+fn fetch_market() -> Result<(Vec<Quote>, String), String> {
+    let mut errors = Vec::new();
+    for host in EASTMONEY_HOSTS {
+        let url = format!("{}{}", host, EASTMONEY_PATH);
+        match curl_bytes(&url, "*/*", None)
+            .and_then(|b| serde_json::from_slice::<Value>(&b).map_err(|e| e.to_string()))
+        {
+            Ok(v) => {
+                let quotes = parse_eastmoney(&v, "东方财富");
+                if !quotes.is_empty() {
+                    return Ok((quotes, "东方财富".to_string()));
+                }
+            }
+            Err(e) => errors.push(format!("{}: {}", host, e)),
+        }
+    }
+    match get_text_gbk(TENCENT_URL) {
+        Ok(text) => {
+            let quotes = parse_tencent(&text);
+            if !quotes.is_empty() {
+                return Ok((quotes, "腾讯财经(备用)".to_string()));
+            }
+        }
+        Err(e) => errors.push(format!("tencent: {}", e)),
+    }
+    Err(errors.join(" | "))
+}
+
+fn secid(q: &Quote) -> String {
+    format!("{}.{}", q.market, q.code)
+}
+
+fn slug_of(q: &Quote) -> String {
+    match secid(q).as_str() {
+        "1.000001" => "sh000001",
+        "0.399001" => "sz399001",
+        "0.399006" => "sz399006",
+        "100.NDX" => "nasdaq",
+        "100.DJIA" => "dowjones",
+        "100.SPX" => "sp500",
+        _ => "index",
+    }
+    .to_string()
+}
+
+fn fmt_volume(value: f64, zh: bool) -> String {
+    if zh {
+        if value >= 1e8 {
+            return format!("{:.2}亿", value / 1e8);
+        }
+        if value >= 1e4 {
+            return format!("{:.2}万", value / 1e4);
+        }
+        return format!("{:.0}", value);
+    }
+    if value >= 1e9 {
+        format!("{:.2}B", value / 1e9)
+    } else if value >= 1e6 {
+        format!("{:.2}M", value / 1e6)
+    } else if value >= 1e3 {
+        format!("{:.1}K", value / 1e3)
+    } else {
+        format!("{:.0}", value)
+    }
+}
+
+fn en_name(name: &str) -> &'static str {
+    match name {
+        "上证指数" => "Shanghai Composite",
+        "深证成指" => "Shenzhen Component",
+        "创业板指" => "ChiNext",
+        "纳斯达克" => "Nasdaq Composite",
+        "道琼斯" => "Dow Jones",
+        "标普500" => "S&P 500",
+        _ => "Index",
+    }
+}
+
+fn market_svg(q: &Quote, lang: &str) -> String {
+    let zh = lang == "zh";
+    let name = if zh { q.name.clone() } else { en_name(&q.name).to_string() };
+    let slug = slug_of(q);
+    let color = if zh {
+        if q.pct > 0.0 { "#e74c3c" } else if q.pct < 0.0 { "#2ea44f" } else { "#8b949e" }
+    } else if q.pct > 0.0 { "#2ea44f" } else if q.pct < 0.0 { "#e74c3c" } else { "#8b949e" };
+    let arrow = if q.pct > 0.0 { "▲" } else if q.pct < 0.0 { "▼" } else { "—" };
+    let tint = if q.pct > 0.0 {
+        if zh { "#fff4f3" } else { "#f2fbf6" }
+    } else if q.pct < 0.0 {
+        if zh { "#f2fbf6" } else { "#fff4f3" }
+    } else {
+        "#f7f8fa"
+    };
+    let bar_low = q.low.min(q.prev);
+    let bar_high = q.high.max(q.prev);
+    let span = (bar_high - bar_low).max(0.01);
+    let (left, right) = (222.0, 414.0);
+    let bar_width = right - left;
+    let close_x = left + (q.price - bar_low) / span * (right - left);
+    let prev_x = left + (q.prev - bar_low) / span * (right - left);
+    let code_label = if zh { "指数" } else { "Index" };
+    let note = if zh { "最近收盘 · 红涨绿跌" } else { "Last close" };
+    let range_label = if zh { "日内区间" } else { "Day range" };
+    let footer = if zh {
+        format!("{} · 仅供参考", q.source)
+    } else {
+        format!("{} · info only", q.source)
+    };
+    let pct_text = format!("{} {:.2} ({:+.2}%)", arrow, q.change.abs(), q.pct);
+    let labels = if zh { ["高", "低", "开", "量"] } else { ["High", "Low", "Open", "Vol"] };
+    format!(
+        r##"<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+  <defs>
+    <linearGradient id="bg-{slug}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="{tint}"/></linearGradient>
+    <linearGradient id="shine-{slug}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{color}" stop-opacity="0"/><stop offset="0.5" stop-color="{color}" stop-opacity="0.12"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-{slug})" stroke="#e6e9ee" stroke-width="1.5"/>
+  <rect x="0" y="6" width="90" height="208" fill="url(#shine-{slug})" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-110 0" to="460 0" dur="7s" repeatCount="indefinite"/></rect>
+  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="{color}" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
+  <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{name}</text>
+  <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">{code_label}: {code}　·　{note}</text>
+  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">{footer}</text>
+  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">{price:.2}</text>
+  <rect x="26" y="113" width="160" height="26" rx="13" fill="{tint}" stroke="{color}" stroke-opacity="0.3"/>
+  <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="{color}">{pct_text}</text>
+  <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">{range_label}</text>
+  <rect x="{left}" y="94" width="{bar_width}" height="7" rx="3.5" fill="#e9edf2"/>
+  <line x1="{prev_x:.1}" y1="88" x2="{prev_x:.1}" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <circle cx="{close_x:.1}" cy="97.5" r="5.5" fill="{color}" stroke="#ffffff" stroke-width="2"/>
+  <text x="{left}" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{low:.2}</text>
+  <text x="{right}" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{high:.2}</text>
+  <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
+  <text x="26" y="166" font-size="9" fill="#8c959f">{l0}</text><text x="26" y="186" font-size="12" font-weight="600" fill="#1f2328">{v0}</text>
+  <text x="128" y="166" font-size="9" fill="#8c959f">{l1}</text><text x="128" y="186" font-size="12" font-weight="600" fill="#1f2328">{v1}</text>
+  <text x="230" y="166" font-size="9" fill="#8c959f">{l2}</text><text x="230" y="186" font-size="12" font-weight="600" fill="#1f2328">{v2}</text>
+  <text x="332" y="166" font-size="9" fill="#8c959f">{l3}</text><text x="332" y="186" font-size="12" font-weight="600" fill="#1f2328">{v3}</text>
+</svg>
+"##,
+        slug = slug,
+        name = esc(&name),
+        code = q.code,
+        code_label = code_label,
+        note = note,
+        footer = esc(&footer),
+        tint = tint,
+        color = color,
+        price = q.price,
+        pct_text = pct_text,
+        range_label = range_label,
+        left = left,
+        right = right,
+        bar_width = bar_width,
+        prev_x = prev_x,
+        close_x = close_x,
+        low = q.low,
+        high = q.high,
+        l0 = labels[0],
+        v0 = format!("{:.2}", q.high),
+        l1 = labels[1],
+        v1 = format!("{:.2}", q.low),
+        l2 = labels[2],
+        v2 = format!("{:.2}", q.open),
+        l3 = labels[3],
+        v3 = fmt_volume(q.volume, zh),
+    )
+}
+
+fn market_block(quotes: &[Quote], lang: &str) -> String {
+    let zh = lang == "zh";
+    let suffix = if zh { "" } else { "-en" };
+    let mut sorted = quotes.to_vec();
+    sorted.sort_by_key(|q| {
+        SECIDS
+            .iter()
+            .position(|s| *s == secid(q))
+            .unwrap_or(99)
+    });
+    let items: Vec<(String, String)> = sorted
+        .iter()
+        .map(|q| (slug_of(q), if zh { q.name.clone() } else { en_name(&q.name).to_string() }))
+        .collect();
+    let grid = |part: &[(String, String)]| -> String {
+        part.chunks(2)
+            .map(|chunk| {
+                let imgs = chunk
+                    .iter()
+                    .map(|(slug, name)| {
+                        format!(
+                            r#"<img src="assets/cards/{slug}{suffix}.svg" alt="{}" width="48%">"#,
+                            esc(name),
+                            slug = slug,
+                            suffix = suffix
+                        )
+                    })
+                    .collect::<Vec<_>>()
+                    .join(" ");
+                format!("<p align=\"center\">{}</p>", imgs)
+            })
+            .collect::<Vec<_>>()
+            .join("\n\n")
+    };
+    let cn = grid(&items[..3.min(items.len())]);
+    let us = grid(&items[3.min(items.len())..]);
+    let (h1, h2, note) = if zh {
+        (
+            "### 🇨🇳 A 股",
+            "### 🇺🇸 美股",
+            "> 数据抓取：周末/休市显示最近收盘 · 仅供参考，不构成投资建议",
+        )
+    } else {
+        (
+            "### 🇨🇳 A-shares",
+            "### 🇺🇸 US markets",
+            "> Snapshot: last close on weekends/holidays · For information only, not investment advice",
+        )
+    };
+    format!("{}\n\n{}\n\n{}\n\n{}\n\n{}", h1, cn, h2, us, note)
+}
+
+fn replace_market(path: &Path, block: &str) -> bool {
+    let Ok(text) = fs::read_to_string(path) else { return false };
+    let Some(a) = text.find(MARKET_START) else { return false };
+    let Some(b) = text.find(MARKET_END) else { return false };
+    let updated = format!(
+        "{}{}\n{}\n{}{}",
+        &text[..a],
+        MARKET_START,
+        block,
+        MARKET_END,
+        &text[b + MARKET_END.len()..]
+    );
+    if updated == text {
+        return false;
+    }
+    let _ = fs::write(path, updated);
+    true
+}
+
 fn main() {
     let token = env::var("GITHUB_TOKEN").ok();
     let root = env::current_dir().unwrap_or_else(|_| Path::new(".").to_path_buf());
@@ -345,5 +698,22 @@ fn main() {
     );
     replace_block(&root.join("README.md"), &block_zh);
     replace_block(&root.join("README-en.md"), &block_en);
+
+    match fetch_market() {
+        Ok((quotes, source)) => {
+            let cards = root.join("assets/cards");
+            let _ = fs::create_dir_all(&cards);
+            for q in &quotes {
+                let slug = slug_of(q);
+                let _ = fs::write(cards.join(format!("{}.svg", slug)), market_svg(q, "zh"));
+                let _ = fs::write(cards.join(format!("{}-en.svg", slug)), market_svg(q, "en"));
+            }
+            replace_market(&root.join("README.md"), &market_block(&quotes, "zh"));
+            replace_market(&root.join("README-en.md"), &market_block(&quotes, "en"));
+            println!("[ok] market cards refreshed via {}", source);
+        }
+        Err(e) => eprintln!("[warn] market refresh skipped: {}", e),
+    }
+
     println!("[ok] GitHub stats, languages and activity refreshed from {} events", events.len());
 }

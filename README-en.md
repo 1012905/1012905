@@ -67,7 +67,7 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 
 <p align="center"><img src="assets/cards/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
 
-> Snapshot: 2026-12-13 00:25 (UTC+8) · Last close on weekends/holidays · For information only, not investment advice
+> Snapshot: last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->
 
 [![Up](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)

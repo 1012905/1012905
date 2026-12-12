@@ -67,7 +67,7 @@
 
 <p align="center"><img src="assets/cards/sp500.svg" alt="标普500" width="48%"></p>
 
-> 数据抓取：2026-12-13 00:25（UTC+8）· 周末/休市显示最近收盘 · 仅供参考，不构成投资建议
+> 数据抓取：周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
 
 [![涨](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)
