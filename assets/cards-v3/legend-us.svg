@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="#ffffff" stroke="#e6e9ee" stroke-width="1.5"/>
-  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="#2ea44f"/>
-  <text x="26" y="42" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">美股</text>
-  <text x="26" y="92" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="#2ea44f">3 大指数</text>
-  <text x="26" y="128" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">绿涨红跌</text>
-  <text x="26" y="152" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">每个交易日收盘后更新</text>
-  <circle cx="390" cy="100" r="34" fill="#2ea44f" opacity="0.08"/>
-  <circle cx="390" cy="100" r="18" fill="none" stroke="#2ea44f" stroke-width="2" opacity="0.35"/>
+  <defs>
+    <linearGradient id="legend-us" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
+  </defs>
+  <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#legend-us)" stroke="#2a3549" stroke-width="1"/>
+  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="#3fb950"/>
+  <circle cx="390" cy="100" r="42" fill="#3fb950" opacity="0.07"/>
+  <circle cx="390" cy="100" r="24" fill="none" stroke="#3fb950" stroke-width="2" opacity="0.25"/>
+  <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">美股</text>
+  <text x="26" y="98" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="#3fb950">3 大指数</text>
+  <text x="26" y="132" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="12" fill="#b9c4d4">绿涨红跌</text>
+  <text x="26" y="154" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="12" fill="#8b98ac">每个交易日收盘后更新</text>
 </svg>

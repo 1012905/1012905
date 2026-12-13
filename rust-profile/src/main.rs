@@ -411,21 +411,18 @@ fn market_svg(q: &Quote, lang: &str) -> String {
     let zh = lang == "zh";
     let name = if zh { q.name.clone() } else { en_name(&q.name).to_string() };
     let slug = slug_of(q);
-    let color = if zh {
-        if q.pct > 0.0 { "#e74c3c" } else if q.pct < 0.0 { "#2ea44f" } else { "#8b949e" }
-    } else if q.pct > 0.0 { "#2ea44f" } else if q.pct < 0.0 { "#e74c3c" } else { "#8b949e" };
-    let arrow = if q.pct > 0.0 { "▲" } else if q.pct < 0.0 { "▼" } else { "—" };
-    let tint = if q.pct > 0.0 {
-        if zh { "#fff4f3" } else { "#f2fbf6" }
+    let color = if q.pct > 0.0 {
+        if zh { "#ff5c5c" } else { "#3fb950" }
     } else if q.pct < 0.0 {
-        if zh { "#f2fbf6" } else { "#fff4f3" }
+        if zh { "#3fb950" } else { "#ff5c5c" }
     } else {
-        "#f7f8fa"
+        "#8b949e"
     };
+    let arrow = if q.pct > 0.0 { "▲" } else if q.pct < 0.0 { "▼" } else { "—" };
     let bar_low = q.low.min(q.prev);
     let bar_high = q.high.max(q.prev);
     let span = (bar_high - bar_low).max(0.01);
-    let (left, right) = (222.0, 414.0);
+    let (left, right) = (240.0, 414.0);
     let bar_width = right - left;
     let close_x = left + (q.price - bar_low) / span * (right - left);
     let prev_x = left + (q.prev - bar_low) / span * (right - left);
@@ -442,29 +439,34 @@ fn market_svg(q: &Quote, lang: &str) -> String {
     format!(
         r##"<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
-    <linearGradient id="bg-{slug}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="{tint}"/></linearGradient>
-    <linearGradient id="shine-{slug}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{color}" stop-opacity="0"/><stop offset="0.5" stop-color="{color}" stop-opacity="0.12"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg-{slug}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
+    <radialGradient id="glow-{slug}" cx="1" cy="0" r="1"><stop offset="0" stop-color="{color}" stop-opacity="0.20"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip-{slug}"><rect x="6" y="6" width="428" height="208" rx="18"/></clipPath>
   </defs>
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-{slug})" stroke="#e6e9ee" stroke-width="1.5"/>
-  <rect x="0" y="6" width="90" height="208" fill="url(#shine-{slug})" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-110 0" to="460 0" dur="7s" repeatCount="indefinite"/></rect>
-  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="{color}" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
-  <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{name}</text>
-  <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">{code_label}: {code}　·　{note}</text>
-  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">{footer}</text>
-  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">{price:.2}</text>
-  <rect x="26" y="113" width="160" height="26" rx="13" fill="{tint}" stroke="{color}" stroke-opacity="0.3"/>
-  <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="{color}">{pct_text}</text>
-  <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">{range_label}</text>
-  <rect x="{left}" y="94" width="{bar_width}" height="7" rx="3.5" fill="#e9edf2"/>
-  <line x1="{prev_x:.1}" y1="88" x2="{prev_x:.1}" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="{close_x:.1}" cy="97.5" r="5.5" fill="{color}" stroke="#ffffff" stroke-width="2"/>
-  <text x="{left}" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{low:.2}</text>
-  <text x="{right}" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">{high:.2}</text>
-  <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
-  <text x="26" y="166" font-size="9" fill="#8c959f">{l0}</text><text x="26" y="186" font-size="12" font-weight="600" fill="#1f2328">{v0}</text>
-  <text x="128" y="166" font-size="9" fill="#8c959f">{l1}</text><text x="128" y="186" font-size="12" font-weight="600" fill="#1f2328">{v1}</text>
-  <text x="230" y="166" font-size="9" fill="#8c959f">{l2}</text><text x="230" y="186" font-size="12" font-weight="600" fill="#1f2328">{v2}</text>
-  <text x="332" y="166" font-size="9" fill="#8c959f">{l3}</text><text x="332" y="186" font-size="12" font-weight="600" fill="#1f2328">{v3}</text>
+  <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#bg-{slug})" stroke="#2a3549" stroke-width="1"/>
+  <g clip-path="url(#clip-{slug})">
+    <rect x="6" y="6" width="428" height="208" fill="url(#glow-{slug})"/>
+    <rect x="6" y="6" width="428" height="3" fill="{color}" opacity="0.9"/>
+    <circle cx="404" cy="34" r="28" fill="{color}" opacity="0.07"/>
+    <circle cx="404" cy="34" r="28" fill="none" stroke="{color}" stroke-opacity="0.18"/>
+  </g>
+  <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">{name}</text>
+  <text x="26" y="62" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b98ac">{code_label}: {code} · {note}</text>
+  <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">{footer}</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">{price:.2}</text>
+  <rect x="26" y="128" width="188" height="28" rx="14" fill="{color}" fill-opacity="0.15" stroke="{color}" stroke-opacity="0.35"/>
+  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="{color}">{pct_text}</text>
+  <text x="240" y="84" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8b98ac">{range_label}</text>
+  <rect x="{left}" y="98" width="{bar_width}" height="6" rx="3" fill="#2b3649"/>
+  <line x1="{prev_x:.1}" y1="92" x2="{prev_x:.1}" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="{close_x:.1}" cy="101" r="5" fill="{color}" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="{left}" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">{low:.2}</text>
+  <text x="{right}" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">{high:.2}</text>
+  <line x1="26" y1="168" x2="414" y2="168" stroke="#2b3649" stroke-width="1"/>
+  <text x="26" y="185" font-size="9" fill="#7d8ba0">{l0}</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">{v0}</text>
+  <text x="128" y="185" font-size="9" fill="#7d8ba0">{l1}</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">{v1}</text>
+  <text x="230" y="185" font-size="9" fill="#7d8ba0">{l2}</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">{v2}</text>
+  <text x="332" y="185" font-size="9" fill="#7d8ba0">{l3}</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">{v3}</text>
 </svg>
 "##,
         slug = slug,
@@ -473,7 +475,6 @@ fn market_svg(q: &Quote, lang: &str) -> String {
         code_label = code_label,
         note = note,
         footer = esc(&footer),
-        tint = tint,
         color = color,
         price = q.price,
         pct_text = pct_text,
@@ -500,27 +501,31 @@ fn legend_svg(group: &str, lang: &str) -> String {
     let zh = lang == "zh";
     let (title, big, line1, line2, accent) = if group == "a" {
         if zh {
-            ("A 股", "3 大指数", "红涨绿跌", "每个交易日收盘后更新", "#e74c3c")
+            ("A 股", "3 大指数", "红涨绿跌", "每个交易日收盘后更新", "#ff5c5c")
         } else {
-            ("A-shares", "3 indices", "Red up / green down", "Updated after each close", "#e74c3c")
+            ("A-shares", "3 indices", "Red up / green down", "Updated after each close", "#ff5c5c")
         }
     } else if zh {
-        ("美股", "3 大指数", "绿涨红跌", "每个交易日收盘后更新", "#2ea44f")
+        ("美股", "3 大指数", "绿涨红跌", "每个交易日收盘后更新", "#3fb950")
     } else {
-        ("US markets", "3 indices", "Green up / red down", "Updated after each close", "#2ea44f")
+        ("US markets", "3 indices", "Green up / red down", "Updated after each close", "#3fb950")
     };
     format!(
         r##"<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="#ffffff" stroke="#e6e9ee" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="legend-{group}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
+  </defs>
+  <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#legend-{group})" stroke="#2a3549" stroke-width="1"/>
   <rect x="6" y="6" width="5" height="208" rx="2.5" fill="{accent}"/>
-  <text x="26" y="42" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">{title}</text>
-  <text x="26" y="92" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" fill="{accent}">{big}</text>
-  <text x="26" y="128" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">{line1}</text>
-  <text x="26" y="152" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="13" fill="#57606a">{line2}</text>
-  <circle cx="390" cy="100" r="34" fill="{accent}" opacity="0.08"/>
-  <circle cx="390" cy="100" r="18" fill="none" stroke="{accent}" stroke-width="2" opacity="0.35"/>
+  <circle cx="390" cy="100" r="42" fill="{accent}" opacity="0.07"/>
+  <circle cx="390" cy="100" r="24" fill="none" stroke="{accent}" stroke-width="2" opacity="0.25"/>
+  <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">{title}</text>
+  <text x="26" y="98" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="34" font-weight="700" fill="{accent}">{big}</text>
+  <text x="26" y="132" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="12" fill="#b9c4d4">{line1}</text>
+  <text x="26" y="154" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="12" fill="#8b98ac">{line2}</text>
 </svg>
 "##,
+        group = group,
         accent = accent,
         title = esc(title),
         big = esc(big),
@@ -546,13 +551,13 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
     let cn_items = items.drain(..3.min(items.len())).collect::<Vec<_>>();
     let us_items = items;
     let grid = |part: &[(String, String)]| -> String {
-        part.chunks(3)
+        part.chunks(2)
             .map(|chunk| {
                 let imgs = chunk
                     .iter()
                     .map(|(slug, name)| {
                         format!(
-                            r#"<img src="assets/cards-v3/{slug}{suffix}.svg" alt="{}" width="31%">"#,
+                            r#"<img src="assets/cards-v3/{slug}{suffix}.svg" alt="{}" width="48%">"#,
                             esc(name),
                             slug = slug,
                             suffix = suffix
@@ -569,7 +574,7 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
     let us = grid(&us_items);
     let (legend_a_name, legend_us_name) = if zh { ("A 股说明", "美股说明") } else { ("A-share legend", "US legend") };
     let legend = format!(
-        "<p align=\"center\"><img src=\"assets/cards-v3/legend-a{suffix}.svg\" alt=\"{}\" width=\"210\"> <img src=\"assets/cards-v3/legend-us{suffix}.svg\" alt=\"{}\" width=\"210\"></p>",
+        "<p align=\"center\"><img src=\"assets/cards-v3/legend-a{suffix}.svg\" alt=\"{}\" width=\"48%\"> <img src=\"assets/cards-v3/legend-us{suffix}.svg\" alt=\"{}\" width=\"48%\"></p>",
         esc(legend_a_name),
         esc(legend_us_name)
     );

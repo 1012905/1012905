@@ -104,13 +104,17 @@
 <!-- MARKET:START -->
 ### 🇨🇳 A 股
 
-<p align="center"><img src="assets/cards-v3/sh000001.svg" alt="上证指数" width="31%"> <img src="assets/cards-v3/sz399001.svg" alt="深证成指" width="31%"> <img src="assets/cards-v3/sz399006.svg" alt="创业板指" width="31%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001.svg" alt="上证指数" width="48%"> <img src="assets/cards-v3/sz399001.svg" alt="深证成指" width="48%"></p>
+
+<p align="center"><img src="assets/cards-v3/sz399006.svg" alt="创业板指" width="48%"></p>
 
 ### 🇺🇸 美股
 
-<p align="center"><img src="assets/cards-v3/nasdaq.svg" alt="纳斯达克" width="31%"> <img src="assets/cards-v3/dowjones.svg" alt="道琼斯" width="31%"> <img src="assets/cards-v3/sp500.svg" alt="标普500" width="31%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq.svg" alt="纳斯达克" width="48%"> <img src="assets/cards-v3/dowjones.svg" alt="道琼斯" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/legend-a.svg" alt="A 股说明" width="210"> <img src="assets/cards-v3/legend-us.svg" alt="美股说明" width="210"></p>
+<p align="center"><img src="assets/cards-v3/sp500.svg" alt="标普500" width="48%"></p>
+
+<p align="center"><img src="assets/cards-v3/legend-a.svg" alt="A 股说明" width="48%"> <img src="assets/cards-v3/legend-us.svg" alt="美股说明" width="48%"></p>
 
 > 数据抓取：周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->

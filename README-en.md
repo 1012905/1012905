@@ -104,13 +104,17 @@
 <!-- MARKET:START -->
 ### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="31%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="31%"> <img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="31%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
+
+<p align="center"><img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="48%"></p>
 
 ### 🇺🇸 US markets
 
-<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="31%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="31%"> <img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="31%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="210"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="210"></p>
+<p align="center"><img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
+
+<p align="center"><img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="48%"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="48%"></p>
 
 > Snapshot: last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->

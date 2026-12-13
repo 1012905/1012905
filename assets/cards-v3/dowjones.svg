@@ -1,26 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
-    <linearGradient id="bg-dowjones" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2fbf6"/></linearGradient>
-    <linearGradient id="shine-dowjones" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2ea44f" stop-opacity="0"/><stop offset="0.5" stop-color="#2ea44f" stop-opacity="0.12"/><stop offset="1" stop-color="#2ea44f" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg-dowjones" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
+    <radialGradient id="glow-dowjones" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0.20"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip-dowjones"><rect x="6" y="6" width="428" height="208" rx="18"/></clipPath>
   </defs>
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-dowjones)" stroke="#e6e9ee" stroke-width="1.5"/>
-  <rect x="0" y="6" width="90" height="208" fill="url(#shine-dowjones)" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-110 0" to="460 0" dur="7s" repeatCount="indefinite"/></rect>
-  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="#2ea44f" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
-  <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">道琼斯</text>
-  <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">指数: DJIA　·　最近收盘 · 红涨绿跌</text>
-  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">东方财富 · 仅供参考</text>
-  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">48993.88</text>
-  <rect x="26" y="113" width="160" height="26" rx="13" fill="#f2fbf6" stroke="#2ea44f" stroke-opacity="0.3"/>
-  <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2ea44f">▼ 154.71 (-0.31%)</text>
-  <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">日内区间</text>
-  <rect x="222" y="94" width="192" height="7" rx="3.5" fill="#e9edf2"/>
-  <line x1="286.7" y1="88" x2="286.7" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="231.0" cy="97.5" r="5.5" fill="#2ea44f" stroke="#ffffff" stroke-width="2"/>
-  <text x="222" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">48968.95</text>
-  <text x="414" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">49501.76</text>
-  <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
-  <text x="26" y="166" font-size="9" fill="#8c959f">高</text><text x="26" y="186" font-size="12" font-weight="600" fill="#1f2328">49501.76</text>
-  <text x="128" y="166" font-size="9" fill="#8c959f">低</text><text x="128" y="186" font-size="12" font-weight="600" fill="#1f2328">48968.95</text>
-  <text x="230" y="166" font-size="9" fill="#8c959f">开</text><text x="230" y="186" font-size="12" font-weight="600" fill="#1f2328">48968.95</text>
-  <text x="332" y="166" font-size="9" fill="#8c959f">量</text><text x="332" y="186" font-size="12" font-weight="600" fill="#1f2328">6.07亿</text>
+  <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#bg-dowjones)" stroke="#2a3549" stroke-width="1"/>
+  <g clip-path="url(#clip-dowjones)">
+    <rect x="6" y="6" width="428" height="208" fill="url(#glow-dowjones)"/>
+    <rect x="6" y="6" width="428" height="3" fill="#3fb950" opacity="0.9"/>
+    <circle cx="404" cy="34" r="28" fill="#3fb950" opacity="0.07"/>
+    <circle cx="404" cy="34" r="28" fill="none" stroke="#3fb950" stroke-opacity="0.18"/>
+  </g>
+  <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">道琼斯</text>
+  <text x="26" y="62" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b98ac">指数: DJIA · 最近收盘 · 红涨绿跌</text>
+  <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">东方财富 · 仅供参考</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">48993.88</text>
+  <rect x="26" y="128" width="188" height="28" rx="14" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.35"/>
+  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#3fb950">▼ 154.71 (-0.31%)</text>
+  <text x="240" y="84" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8b98ac">日内区间</text>
+  <rect x="240" y="98" width="174" height="6" rx="3" fill="#2b3649"/>
+  <line x1="298.7" y1="92" x2="298.7" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="248.1" cy="101" r="5" fill="#3fb950" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">48968.95</text>
+  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">49501.76</text>
+  <line x1="26" y1="168" x2="414" y2="168" stroke="#2b3649" stroke-width="1"/>
+  <text x="26" y="185" font-size="9" fill="#7d8ba0">高</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">49501.76</text>
+  <text x="128" y="185" font-size="9" fill="#7d8ba0">低</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">48968.95</text>
+  <text x="230" y="185" font-size="9" fill="#7d8ba0">开</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">48968.95</text>
+  <text x="332" y="185" font-size="9" fill="#7d8ba0">量</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">6.07亿</text>
 </svg>

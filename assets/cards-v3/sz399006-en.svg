@@ -1,26 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
-    <linearGradient id="bg-sz399006" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff4f3"/></linearGradient>
-    <linearGradient id="shine-sz399006" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e74c3c" stop-opacity="0"/><stop offset="0.5" stop-color="#e74c3c" stop-opacity="0.12"/><stop offset="1" stop-color="#e74c3c" stop-opacity="0"/></linearGradient>
+    <linearGradient id="bg-sz399006" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
+    <radialGradient id="glow-sz399006" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff5c5c" stop-opacity="0.20"/><stop offset="1" stop-color="#ff5c5c" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip-sz399006"><rect x="6" y="6" width="428" height="208" rx="18"/></clipPath>
   </defs>
-  <rect x="6" y="6" width="428" height="208" rx="16" fill="url(#bg-sz399006)" stroke="#e6e9ee" stroke-width="1.5"/>
-  <rect x="0" y="6" width="90" height="208" fill="url(#shine-sz399006)" opacity="0.45"><animateTransform attributeName="transform" type="translate" from="-110 0" to="460 0" dur="7s" repeatCount="indefinite"/></rect>
-  <rect x="6" y="6" width="5" height="208" rx="2.5" fill="#e74c3c" opacity="0.35"><animate attributeName="opacity" values="0.35;0.85;0.35" dur="3.2s" repeatCount="indefinite"/></rect>
-  <text x="26" y="38" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#1f2328">ChiNext</text>
-  <text x="26" y="57" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#6e7781">Index: 399006　·　Last close</text>
-  <text x="414" y="57" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="8" fill="#9aa4af">东方财富 · info only</text>
-  <text x="26" y="103" font-family="system-ui, sans-serif" font-size="30" font-weight="700" fill="#1f2328">2316.96</text>
-  <rect x="26" y="113" width="160" height="26" rx="13" fill="#fff4f3" stroke="#e74c3c" stroke-opacity="0.3"/>
-  <text x="38" y="131" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#e74c3c">▼ 22.35 (-0.96%)</text>
-  <text x="222" y="78" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8c959f">Day range</text>
-  <rect x="222" y="94" width="192" height="7" rx="3.5" fill="#e9edf2"/>
-  <line x1="409.7" y1="88" x2="409.7" y2="107" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="3 2"/>
-  <circle cx="355.1" cy="97.5" r="5.5" fill="#e74c3c" stroke="#ffffff" stroke-width="2"/>
-  <text x="222" y="122" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">2262.48</text>
-  <text x="414" y="122" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8c959f">2341.09</text>
-  <line x1="26" y1="146" x2="414" y2="146" stroke="#eef1f4" stroke-width="1"/>
-  <text x="26" y="166" font-size="9" fill="#8c959f">High</text><text x="26" y="186" font-size="12" font-weight="600" fill="#1f2328">2341.09</text>
-  <text x="128" y="166" font-size="9" fill="#8c959f">Low</text><text x="128" y="186" font-size="12" font-weight="600" fill="#1f2328">2262.48</text>
-  <text x="230" y="166" font-size="9" fill="#8c959f">Open</text><text x="230" y="186" font-size="12" font-weight="600" fill="#1f2328">2274.20</text>
-  <text x="332" y="166" font-size="9" fill="#8c959f">Vol</text><text x="332" y="186" font-size="12" font-weight="600" fill="#1f2328">173.53M</text>
+  <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#bg-sz399006)" stroke="#2a3549" stroke-width="1"/>
+  <g clip-path="url(#clip-sz399006)">
+    <rect x="6" y="6" width="428" height="208" fill="url(#glow-sz399006)"/>
+    <rect x="6" y="6" width="428" height="3" fill="#ff5c5c" opacity="0.9"/>
+    <circle cx="404" cy="34" r="28" fill="#ff5c5c" opacity="0.07"/>
+    <circle cx="404" cy="34" r="28" fill="none" stroke="#ff5c5c" stroke-opacity="0.18"/>
+  </g>
+  <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">ChiNext</text>
+  <text x="26" y="62" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b98ac">Index: 399006 · Last close</text>
+  <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">东方财富 · info only</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">2316.96</text>
+  <rect x="26" y="128" width="188" height="28" rx="14" fill="#ff5c5c" fill-opacity="0.15" stroke="#ff5c5c" stroke-opacity="0.35"/>
+  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#ff5c5c">▼ 22.35 (-0.96%)</text>
+  <text x="240" y="84" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8b98ac">Day range</text>
+  <rect x="240" y="98" width="174" height="6" rx="3" fill="#2b3649"/>
+  <line x1="410.1" y1="92" x2="410.1" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="360.6" cy="101" r="5" fill="#ff5c5c" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2262.48</text>
+  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2341.09</text>
+  <line x1="26" y1="168" x2="414" y2="168" stroke="#2b3649" stroke-width="1"/>
+  <text x="26" y="185" font-size="9" fill="#7d8ba0">High</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">2341.09</text>
+  <text x="128" y="185" font-size="9" fill="#7d8ba0">Low</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">2262.48</text>
+  <text x="230" y="185" font-size="9" fill="#7d8ba0">Open</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">2274.20</text>
+  <text x="332" y="185" font-size="9" fill="#7d8ba0">Vol</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">173.53M</text>
 </svg>
