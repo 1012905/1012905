@@ -5,7 +5,7 @@
 
   <h1>你好，我是 F74A9 👋</h1>
 
-  <p><b>在贵阳写 Rust，做 AI Agent 和桌面工具。</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 的 Rust 重写作者 / 2.x 维护者。做本地运行、权限可控、模型自选的开发工具。</p>
+  <p><b>在贵阳写 Rust，做 AI Agent 和桌面工具。</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 的 Rust 重写作者 / 2.x 维护者。其余时间写点顺手的小工具。</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
@@ -14,7 +14,7 @@
   </p>
 </div>
 
-> **工具应该归用户所有**：本地运行、权限可控、模型自选。
+> **工具应该归用户所有。**
 
 ## 🔭 现在在做
 
@@ -76,7 +76,7 @@
 
 ## 🧑‍💻 关于我
 
-- 🧭 **当前主题**：Local-first / AI Agent / 桌面工具。
+- 🧭 **最近在做**：AI Agent 和桌面工具。
 - 🧪 **工程偏好**：可验证、可回滚、密钥由你保管；不喜欢「只在演示里好看」的工具。
 - 📚 **也在关注**：基金、ACG、烹饪、蔚蓝档案、三角洲行动。
 - 📍 **坐标**：贵州贵阳 🇨🇳。

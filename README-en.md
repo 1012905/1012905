@@ -5,7 +5,7 @@
 
   <h1>Hi, I'm F74A9 👋</h1>
 
-  <p><b>I write Rust in Guiyang, building AI agents and desktop tools.</b><br>GitHub: 1012905, author of the Rust rewrite and 2.x maintainer of DeepSeek-Reasonix-rs. I build tools that run locally, keep permissions explicit, and let you pick the model.</p>
+  <p><b>I write Rust in Guiyang, building AI agents and desktop tools.</b><br>GitHub: 1012905, author of the Rust rewrite and 2.x maintainer of DeepSeek-Reasonix-rs. I also write small tools whenever something bugs me.</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
@@ -14,7 +14,7 @@
   </p>
 </div>
 
-> **Tools should belong to users**: local runtime, explicit permissions, your choice of model.
+> **Tools should belong to users.**
 
 ## 🔭 Currently working on
 
@@ -46,7 +46,7 @@
 </p>
 
 - [DailyMentalMath](https://github.com/1012905/DailyMentalMath) — offline mental-math practice: four operations within 100, 17 problem types, 4 modes, achievements and stats; PWA / desktop installable.
-- [MeloHeal](https://github.com/1012905/MeloHeal) — local-first music and playlist manager: random picks and stats, no account, no backend, no tracking.
+- [MeloHeal](https://github.com/1012905/MeloHeal) — local music and playlist manager: random picks and stats, no account, no backend, no tracking.
 - [reasonix-registry](https://github.com/1012905/reasonix-registry) — signed content registry for Reasonix Studio: skills, themes, MCP servers and plugins, published as a minisign-signed index after PR review.
 
 ## 🧰 Tech stack
@@ -76,7 +76,7 @@
 
 ## 🧑‍💻 About me
 
-- 🧭 **Current focus**: local-first tools, AI agents, desktop apps.
+- 🧭 **Current focus**: AI agents and desktop tools.
 - 🧪 **Engineering taste**: verifiable, reversible, keys under your control — no "demo-only" tools.
 - 📚 **Also into**: funds, ACG, cooking, Blue Archive, Delta Force.
 - 📍 **Based in**: Guiyang, Guizhou, China 🇨🇳.
