@@ -37,7 +37,7 @@
 | **BYO model** | DeepSeek preset, any OpenAI-compatible endpoint; your keys stay yours |
 | **Plugin ecosystem** | MCP tools, prompts and resources + Extension Protocol v2, configured in `reasonix.toml` |
 
-<p align="center"><img src="assets/reasonix/desktop-rust-dark.png" width="82%" alt="Reasonix Studio desktop preview"></p>
+<p align="center"><img src="assets/reasonix/shell-light.png" width="82%" alt="Reasonix Studio desktop preview"></p>
 
 <p align="center">
   <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Docs-Website-7C3AED?style=for-the-badge" alt="Docs"></a>
