@@ -3,7 +3,7 @@
 <div align="center">
   <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
 
-  <h1>F74A9：用 Rust 做本地优先的 AI 工具</h1>
+  <h1>你好，我是 F74A9 👋</h1>
 
   <p><b>Rust / Tauri · Local-first AI Agent · 贵阳</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 作者。做离线可用、逐次授权、数据归用户的开发工具。</p>
 

@@ -3,7 +3,7 @@
 <div align="center">
   <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
 
-  <h1>F74A9: Building local-first AI tools with Rust</h1>
+  <h1>Hi, I'm F74A9 👋</h1>
 
   <p><b>Rust / Tauri · Local-first AI Agent · Guiyang, China</b><br>GitHub: 1012905, author of DeepSeek-Reasonix-rs. I build tools that stay local, ask before acting, and keep data under your control.</p>
 
