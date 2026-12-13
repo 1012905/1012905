@@ -1,7 +1,7 @@
 <p align="right"><b>English</b> · <a href="README.md">简体中文</a></p>
 
 <div align="center">
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo.svg" width="180" alt="Reasonix"></a>
 
   <h1>Hi, I'm F74A9 👋</h1>
 
