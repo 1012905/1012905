@@ -1,87 +1,91 @@
+<p align="right"><b>English</b> · <a href="README.md">简体中文</a></p>
+
+<div align="center">
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
+
+  <h1>F74A9: Building local-first AI tools with Rust</h1>
+
+  <p><b>Rust / Tauri · Local-first AI Agent · Guiyang, China</b><br>GitHub: 1012905, author of DeepSeek-Reasonix-rs. I build tools that stay local, ask before acting, and keep data under your control.</p>
+
+  <p>
+    <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/issues"><img src="https://img.shields.io/github/issues/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&amp;label=Issues&amp;color=7C3AED" alt="Issues"></a>
+  </p>
+</div>
+
+> **Tools should belong to users**: local-first, offline-friendly, bring your own model.
+
+## 🔭 Currently working on
+
+- 🚀 **DeepSeek-Reasonix-rs**: shipping features and docs for a local-first AI coding agent.
+- 🔐 **reasonix-registry**: signed registry for community skills, themes, MCP servers and plugins, reviewed via PR.
+- 📈 **Daily market cards**: A-share and US market snapshots, updated after close. Red = up, green = down.
+
+## ⭐ Featured work
+
+### [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&amp;logo=github&amp;label=stars" alt="stars"></a>
+
+> Reads your project, edits files, runs commands and tests — every step is approved by you and reversible.
+
+| Capability | Why it matters |
+| :--- | :--- |
+| **Per-call approval** | File writes and command calls need explicit confirmation |
+| **Plan mode** | Review the plan before the agent touches your code |
+| **File rewind** | Experiments are safe: changes can be rolled back |
+| **Four entry points** | Desktop app · terminal TUI · browser · editor via ACP |
+| **BYO model** | DeepSeek or any OpenAI-compatible model; data stays local |
+
+<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix desktop preview"></p>
+
 <p align="center">
-  <a href="README.md">简体中文</a> · <b>English</b>
+  <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Docs-Website-7C3AED?style=for-the-badge" alt="Docs"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/issues"><img src="https://img.shields.io/github/issues/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&amp;label=Issues&amp;color=7C3AED" alt="Issues"></a>
 </p>
 
-<h1 align="center">Hi, I'm 1012905 👋</h1>
+- [DailyMentalMath](https://github.com/1012905/DailyMentalMath) — offline mental-math practice: four operations within 100, 17 problem types, 4 modes, achievements and stats; PWA / desktop installable.
+- [MeloHeal](https://github.com/1012905/MeloHeal) — local-first music and playlist manager: random picks and stats, no account, no backend, no tracking.
+- [reasonix-registry](https://github.com/1012905/reasonix-registry) — signed content registry for Reasonix Studio: skills, themes, MCP servers and plugins, published as a minisign-signed index after PR review.
 
-<p align="center">
-  <b>Rust developer building local-first AI tools</b><br>
-  Author of DeepSeek-Reasonix-rs · Based in Guiyang, China. I write code, watch the markets, and drop by Schale when I can.
-</p>
-
-<p align="center">
-  <a href="https://github.com/1012905?tab=followers"><img src="https://img.shields.io/github/followers/1012905?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=followers&amp;color=181717" alt="followers"></a>
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&amp;logo=github&amp;label=Reasonix%20stars&amp;color=7C3AED" alt="Reasonix stars"></a>
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/commits/main"><img src="https://img.shields.io/github/commit-activity/y/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&amp;label=commits%2Fyr&amp;color=2EA043" alt="commit activity"></a>
-</p>
-
-## 🧰 Stack at a glance
+## 🧰 Tech stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&amp;logo=rust&amp;logoColor=black" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js">
   <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&amp;logo=tauri&amp;logoColor=black" alt="Tauri">
+  <img src="https://img.shields.io/badge/SolidJS-2C4C7C?style=for-the-badge" alt="SolidJS">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
 </p>
 
-## 🚀 Currently maintaining
-
-<table>
-<tr>
-<td align="center" width="170" valign="middle">
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" alt="Reasonix" width="150"></a>
-</td>
-<td valign="middle">
-  <h3>DeepSeek-Reasonix-rs <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github" alt="stars"></a></h3>
-  <p>Local-first AI coding agent: reads your project, edits files, runs commands and tests with per-call permissions, plan mode and file rewind. Bring your own DeepSeek / OpenAI-compatible model.</p>
-  <p>Desktop app · terminal TUI · browser · editor via ACP</p>
-  <p>
-    <img src="https://img.shields.io/badge/Per--call%20approval-permissions-7C3AED?style=flat-square" alt="Per-call approval">
-    <img src="https://img.shields.io/badge/Plan%20mode-plan-7C3AED?style=flat-square" alt="Plan mode">
-    <img src="https://img.shields.io/badge/File%20rewind-history-7C3AED?style=flat-square" alt="File rewind">
-    <img src="https://img.shields.io/badge/BYO%20model-DeepSeek%2FOpenAI-00A3E0?style=flat-square" alt="Bring your own model">
-  </p>
-  <p>
-    <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
-    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
-    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/blob/main/docs/GUIDE.md"><img src="https://img.shields.io/badge/Guide-Read%20me-00A3E0?style=for-the-badge" alt="Guide"></a>
-  </p>
-</td>
-</tr>
-</table>
-
-## 🧩 Other projects
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [DailyMentalMath](https://github.com/1012905/DailyMentalMath) | Daily mental-math trainer: 17 exercise types, 4 modes, achievements and stats. Fully offline, installable as a PWA or desktop app | Solid.js · Vite · Tauri |
-| [MeloHeal](https://github.com/1012905/MeloHeal) | Local-only music library and playlist manager with random pick and listening stats. No account, no backend, no tracking | Solid.js · Vite · Tauri |
-| [reasonix-registry](https://github.com/1012905/reasonix-registry) | Signed content registry for Reasonix Studio: skills, themes, MCP manifests and plugins, published as a minisign-signed index after PR review | JavaScript · CI |
-
-## 🧑‍💻 About me
-
-- 🧭 **Now**：shipping Reasonix features · maintaining the signed registry · refreshing daily market cards
-- 🛠 **Stack**：Rust / TypeScript / Vue / Tauri, plus small front-end utilities
-- 🌱 **Into**：programming, funds, ACG, cooking, Blue Archive and Delta Force
-- 📍 **Based in**：Guiyang, Guizhou, China ｜ 📫 contact below
-
-> 💡 I care about local-first, offline-capable, bring-your-own-model tools: software should belong to its users.  
-> ⭐ If any of these helped you, a star is the best encouragement.
-
-## 📊 GitHub at a glance
+<details>
+<summary>📊 Show GitHub activity and stats</summary>
 
 <!-- GITHUB:START -->
-<p align="center"><a href="https://github.com/1012905"><img src="assets/github/activity-en.svg" alt="GitHub activity" width="100%"></a></p>
+<p align="center"><a href="https://github.com/1012905"><img src="assets/github/activity.svg" alt="GitHub activity" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://github.com/1012905"><img src="assets/github/stats-en.svg" alt="GitHub stats" width="49%"></a>
-  <a href="https://github.com/1012905"><img src="assets/github/langs-en.svg" alt="Top languages" width="49%"></a>
+  <a href="https://github.com/1012905"><img src="assets/github/stats.svg" alt="GitHub stats" width="49%"></a>
+  <a href="https://github.com/1012905"><img src="assets/github/langs.svg" alt="Top languages" width="49%"></a>
 </p>
 <!-- GITHUB:END -->
 
-## 🎮 Blue Archive
+</details>
 
-> 🏫 Sensei, care to drop by Schale?
+## 🧑‍💻 About me
+
+- 🧭 **Current focus**: local-first tools, AI agents, desktop apps.
+- 🧪 **Engineering taste**: verifiable, reversible, and local by default — no "demo-only" tools.
+- 📚 **Also into**: funds, ACG, cooking, Blue Archive, Delta Force.
+- 📍 **Based in**: Guiyang, Guizhou, China 🇨🇳.
+
+## 🎮 Blue Archive corner
+
+<details>
+<summary>Open to meet the Game Development Department</summary>
+
+> 🏫 Sensei, come by Schale again today?
 
 <p align="center">
   <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="190" alt="Yuzu"></a>
@@ -92,40 +96,40 @@
 
 <p align="center">🕹️ Game Development Department: Yuzu · Momoi · Midori · Arisu</p>
 
-<p align="center">
-  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/Blue%20Archive-%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88-00A3E0?style=for-the-badge" alt="Blue Archive"></a>
-  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/%E8%80%81%E5%B8%88-%E5%8A%A0%E6%B2%B9%EF%BC%81-F7B500?style=for-the-badge" alt="Sensei"></a>
-</p>
+</details>
 
-## 📈 Market snapshot (daily)
+## 📈 Daily market cards
 
-> A-share convention: **🔴 red = up, 🟢 green = down**. Quotes from Eastmoney, refreshed daily after market close; last close on weekends/holidays.
+<details>
+<summary>Open to view A-share and US market snapshots</summary>
+
+> A-share convention: **🔴 red = up, 🟢 green = down**. Data from Eastmoney, updated after close; weekends and holidays show the latest close. For reference only, not investment advice.
 
 <!-- MARKET:START -->
 ### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001.svg" alt="Shenzhen Component" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sz399006.svg" alt="ChiNext" width="48%"></p>
 
 ### 🇺🇸 US markets
 
-<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq.svg" alt="Nasdaq" width="48%"> <img src="assets/cards-v3/dowjones.svg" alt="Dow Jones" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sp500.svg" alt="S&P 500" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="48%"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="48%"></p>
-
-> Snapshot: last close on weekends/holidays · For information only, not investment advice
+<p align="center"><img src="assets/cards-v3/legend-a.svg" alt="A-share legend" width="48%"> <img src="assets/cards-v3/legend-us.svg" alt="US market legend" width="48%"></p>
 <!-- MARKET:END -->
 
-## 🏖️ Contact
+</details>
 
-Open to Rust / Tauri / AI Agent collaborations, or just drop an Issue if you hit a bug in Reasonix.
+## 📫 Contact
+
+Open to Rust / Tauri / AI Agent collaborations, or Reasonix bug reports. If a project helped you, a ⭐ is the best encouragement.
 
 <p align="center">
-  <a href="mailto:10129hys@gmail.com"><img src="https://img.shields.io/badge/Gmail-10129hys%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="mailto:246839837@qq.com"><img src="https://img.shields.io/badge/Email-246839837%40qq.com-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/1012905"><img src="https://img.shields.io/badge/GitHub-1012905-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/issues"><img src="https://img.shields.io/github/issues/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&label=Issues&color=7C3AED" alt="Issues"></a>
+  <a href="mailto:10129hys@gmail.com"><img src="https://img.shields.io/badge/Gmail-10129hys%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
+  <a href="mailto:246839837@qq.com"><img src="https://img.shields.io/badge/QQ-246839837%40qq.com-12B7F5?style=for-the-badge&amp;logo=tencentqq&amp;logoColor=white" alt="QQ mail"></a>
+  <a href="https://github.com/1012905"><img src="https://img.shields.io/badge/GitHub-1012905-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/issues"><img src="https://img.shields.io/github/issues/1012905/DeepSeek-Reasonix-rs?style=for-the-badge&amp;label=Issues&amp;color=7C3AED" alt="Issues"></a>
 </p>
