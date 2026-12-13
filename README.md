@@ -1,7 +1,7 @@
 <p align="right"><a href="README-en.md">English</a> · <b>简体中文</b></p>
 
 <div align="center">
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo.svg" width="180" alt="Reasonix"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
 
   <h1>你好，我是 F74A9 👋</h1>
 
@@ -37,7 +37,7 @@
 | **模型自选** | DeepSeek 预置，任意 OpenAI 兼容端点可接入；密钥由你保管 |
 | **插件生态** | MCP 工具 / 提示词 / 资源 + Extension Protocol v2，配置都在 `reasonix.toml` |
 
-<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix Studio 桌面端预览"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-skills-preview.png" width="82%" alt="Reasonix Studio 桌面端预览"></p>
 
 <p align="center">
   <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/文档站-在线阅读-7C3AED?style=for-the-badge" alt="Docs"></a>

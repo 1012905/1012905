@@ -1,7 +1,7 @@
 <p align="right"><b>English</b> · <a href="README.md">简体中文</a></p>
 
 <div align="center">
-  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo.svg" width="180" alt="Reasonix"></a>
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" width="180" alt="Reasonix"></a>
 
   <h1>Hi, I'm F74A9 👋</h1>
 
@@ -37,7 +37,7 @@
 | **BYO model** | DeepSeek preset, any OpenAI-compatible endpoint; your keys stay yours |
 | **Plugin ecosystem** | MCP tools, prompts and resources + Extension Protocol v2, configured in `reasonix.toml` |
 
-<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix Studio desktop preview"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-skills-preview.png" width="82%" alt="Reasonix Studio desktop preview"></p>
 
 <p align="center">
   <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Docs-Website-7C3AED?style=for-the-badge" alt="Docs"></a>
