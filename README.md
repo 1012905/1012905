@@ -31,28 +31,39 @@
   来自贵州贵阳。写代码、看行情，偶尔陪老师们喝杯咖啡。
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/AI%20Agent-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent">
-  <img src="https://img.shields.io/badge/Blue%20Archive-00A3E0?style=for-the-badge" alt="Blue Archive">
-</p>
+## 🚀 正在维护
 
-## 🧑‍💻 关于我
+<table>
+<tr>
+<td align="center" width="170" valign="middle">
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" alt="Reasonix" width="150"></a>
+</td>
+<td valign="middle">
+  <h3>DeepSeek-Reasonix-rs <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github" alt="stars"></a></h3>
+  <p>本地优先 AI 编程助手：读取项目、编辑文件、执行命令与测试，逐次授权 + 计划模式 + 文件回溯；支持 DeepSeek / OpenAI 兼容模型。</p>
+  <p>桌面端 · 终端 TUI · 浏览器 · 编辑器 ACP</p>
+  <p>
+    <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/blob/main/docs/GUIDE.md"><img src="https://img.shields.io/badge/Guide-Read%20me-00A3E0?style=for-the-badge" alt="Guide"></a>
+  </p>
+</td>
+</tr>
+</table>
 
-- 🔭 **正在维护**：[DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) —— 本地优先的开源 AI 编程助手
-- 🛠 **技术栈**：Rust / TypeScript / Vue / Tauri，也写些前端小工具
-- 🌱 **感兴趣**：编程、基金、ACG、烹饪、蔚蓝档案、三角洲行动
-- 📍 **坐标**：贵州贵阳 🇨🇳 ｜ 📫 联系方式见文末
-
-## 🚀 精选项目
+## 🧩 其他项目
 
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
-| [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) [![stars](https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github)](https://github.com/1012905/DeepSeek-Reasonix-rs) | 本地优先 AI 编程助手：读取项目、编辑文件、执行命令与测试，逐次授权 + 计划模式 + 文件回溯；支持 DeepSeek / OpenAI 兼容模型，桌面、TUI、浏览器、ACP 编辑器多端可用 | Rust · Vue · Tauri |
 | [DailyMentalMath](https://github.com/1012905/DailyMentalMath) | 口算天天练：100 以内四则运算、17 种题型、4 种模式、成就与统计；纯前端离线可用，可装成 PWA / 桌面应用 | Solid.js · Vite · Tauri |
 | [MeloHeal](https://github.com/1012905/MeloHeal) | 音愈时光：纯本地的歌曲管理与歌单工具，随机选歌、分类统计，无账号、无后端、无跟踪 | Solid.js · Vite · Tauri |
 | [reasonix-registry](https://github.com/1012905/reasonix-registry) | Reasonix Studio 的签名内容仓库：技能、主题、MCP 清单与插件，PR 审核后发布 minisign 签名的索引 | JavaScript · CI |
+
+## 🧑‍💻 关于我
+
+- 🛠 **技术栈**：Rust / TypeScript / Vue / Tauri，也写些前端小工具
+- 🌱 **感兴趣**：编程、基金、ACG、烹饪、蔚蓝档案、三角洲行动
+- 📍 **坐标**：贵州贵阳 🇨🇳 ｜ 📫 联系方式见文末
 
 > ⭐ 如果这些项目帮到了你，点个 star 就是最好的鼓励。
 

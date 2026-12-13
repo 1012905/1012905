@@ -31,28 +31,39 @@
   Based in Guiyang, China. I write code, watch the markets, and drop by Schale when I can.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/AI%20Agent-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent">
-  <img src="https://img.shields.io/badge/Blue%20Archive-00A3E0?style=for-the-badge" alt="Blue Archive">
-</p>
+## 🚀 Currently maintaining
 
-## 🧑‍💻 About me
+<table>
+<tr>
+<td align="center" width="170" valign="middle">
+  <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/logo-ghost-wave-effect.svg" alt="Reasonix" width="150"></a>
+</td>
+<td valign="middle">
+  <h3>DeepSeek-Reasonix-rs <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github" alt="stars"></a></h3>
+  <p>Local-first AI coding agent: reads your project, edits files, runs commands and tests with per-call permissions, plan mode and file rewind. Bring your own DeepSeek / OpenAI-compatible model.</p>
+  <p>Desktop app · terminal TUI · browser · editor via ACP</p>
+  <p>
+    <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+    <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/blob/main/docs/GUIDE.md"><img src="https://img.shields.io/badge/Guide-Read%20me-00A3E0?style=for-the-badge" alt="Guide"></a>
+  </p>
+</td>
+</tr>
+</table>
 
-- 🔭 **Maintaining**：[DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) — a local-first, open-source AI coding agent
-- 🛠 **Stack**：Rust / TypeScript / Vue / Tauri, plus small front-end utilities
-- 🌱 **Into**：programming, funds, ACG, cooking, Blue Archive and Delta Force
-- 📍 **Based in**：Guiyang, Guizhou, China ｜ 📫 contact below
-
-## 🚀 Selected projects
+## 🧩 Other projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) [![stars](https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github)](https://github.com/1012905/DeepSeek-Reasonix-rs) | Local-first AI coding agent: reads your project, edits files, runs commands and tests with per-call permissions, plan mode and file rewind. Bring your own DeepSeek / OpenAI-compatible model; use it from the desktop app, TUI, browser or editor via ACP | Rust · Vue · Tauri |
 | [DailyMentalMath](https://github.com/1012905/DailyMentalMath) | Daily mental-math trainer: 17 exercise types, 4 modes, achievements and stats. Fully offline, installable as a PWA or desktop app | Solid.js · Vite · Tauri |
 | [MeloHeal](https://github.com/1012905/MeloHeal) | Local-only music library and playlist manager with random pick and listening stats. No account, no backend, no tracking | Solid.js · Vite · Tauri |
 | [reasonix-registry](https://github.com/1012905/reasonix-registry) | Signed content registry for Reasonix Studio: skills, themes, MCP manifests and plugins, published as a minisign-signed index after PR review | JavaScript · CI |
+
+## 🧑‍💻 About me
+
+- 🛠 **Stack**：Rust / TypeScript / Vue / Tauri, plus small front-end utilities
+- 🌱 **Into**：programming, funds, ACG, cooking, Blue Archive and Delta Force
+- 📍 **Based in**：Guiyang, Guizhou, China ｜ 📫 contact below
 
 > ⭐ If any of these helped you, a star is the best encouragement.
 
