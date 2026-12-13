@@ -2,6 +2,28 @@
   <b>简体中文</b> · <a href="README-en.md">English</a>
 </p>
 
+<p align="center">
+  <img src="https://static.wikitide.net/bluearchivewiki/e/e7/BG_CS_Arona.jpg" alt="Arona wallpaper" width="620">
+</p>
+
+<p align="center">🩵 阿洛娜 / Arona</p>
+
+<p align="center">
+  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="210" alt="Yuzu"></a>
+  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="210" alt="Momoi"></a>
+  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="210" alt="Midori"></a>
+  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="210" alt="Arisu"></a>
+</p>
+
+<p align="center">🕹️ 游戏开发部：花冈柚子 · 才羽桃 · 才羽绿 · 天童爱丽丝</p>
+
+<p align="center">
+  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/Blue%20Archive-%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88-00A3E0?style=for-the-badge" alt="Blue Archive"></a>
+  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/%E8%80%81%E5%B8%88-%E5%8A%A0%E6%B2%B9%EF%BC%81-F7B500?style=for-the-badge" alt="Sensei"></a>
+</p>
+
+---
+
 <h1 align="center">你好，我是 1012905 👋</h1>
 
 <p align="center">
@@ -44,30 +66,6 @@
   <a href="https://github.com/1012905"><img src="assets/github/langs.svg" alt="常用语言" width="49%"></a>
 </p>
 <!-- GITHUB:END -->
-
-## 🎮 蔚蓝档案
-
-> 🏫 老师，今天也来夏莱坐坐吗？
-
-<p align="center">
-  <img src="https://static.wikitide.net/bluearchivewiki/e/e7/BG_CS_Arona.jpg" alt="Arona wallpaper" width="420">
-</p>
-
-<p align="center">🩵 阿洛娜 / Arona</p>
-
-<p align="center">
-  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="170" alt="Yuzu"></a>
-  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="170" alt="Momoi"></a>
-  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="170" alt="Midori"></a>
-  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="170" alt="Arisu"></a>
-</p>
-
-<p align="center">🕹️ 游戏开发部：花冈柚子 · 才羽桃 · 才羽绿 · 天童爱丽丝</p>
-
-<p align="center">
-  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/Blue%20Archive-%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88-00A3E0?style=for-the-badge" alt="Blue Archive"></a>
-  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/%E8%80%81%E5%B8%88-%E5%8A%A0%E6%B2%B9%EF%BC%81-F7B500?style=for-the-badge" alt="Sensei"></a>
-</p>
 
 ## 📈 行情速览（每日更新）
 
