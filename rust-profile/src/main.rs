@@ -543,18 +543,16 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
         .iter()
         .map(|q| (slug_of(q), if zh { q.name.clone() } else { en_name(&q.name).to_string() }))
         .collect();
-    let mut cn_items = items.drain(..3.min(items.len())).collect::<Vec<_>>();
-    cn_items.push(("legend-a".into(), if zh { "A 股说明".into() } else { "A-share legend".into() }));
-    let mut us_items = items;
-    us_items.push(("legend-us".into(), if zh { "美股说明".into() } else { "US legend".into() }));
+    let cn_items = items.drain(..3.min(items.len())).collect::<Vec<_>>();
+    let us_items = items;
     let grid = |part: &[(String, String)]| -> String {
-        part.chunks(2)
+        part.chunks(3)
             .map(|chunk| {
                 let imgs = chunk
                     .iter()
                     .map(|(slug, name)| {
                         format!(
-                            r#"<img src="assets/cards-v3/{slug}{suffix}.svg" alt="{}" width="48%">"#,
+                            r#"<img src="assets/cards-v3/{slug}{suffix}.svg" alt="{}" width="31%">"#,
                             esc(name),
                             slug = slug,
                             suffix = suffix
@@ -569,6 +567,12 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
     };
     let cn = grid(&cn_items);
     let us = grid(&us_items);
+    let (legend_a_name, legend_us_name) = if zh { ("A 股说明", "美股说明") } else { ("A-share legend", "US legend") };
+    let legend = format!(
+        "<p align=\"center\"><img src=\"assets/cards-v3/legend-a{suffix}.svg\" alt=\"{}\" width=\"210\"> <img src=\"assets/cards-v3/legend-us{suffix}.svg\" alt=\"{}\" width=\"210\"></p>",
+        esc(legend_a_name),
+        esc(legend_us_name)
+    );
     let (h1, h2, note) = if zh {
         (
             "### 🇨🇳 A 股",
@@ -582,7 +586,7 @@ fn market_block(quotes: &[Quote], lang: &str) -> String {
             "> Snapshot: last close on weekends/holidays · For information only, not investment advice",
         )
     };
-    format!("{}\n\n{}\n\n{}\n\n{}\n\n{}", h1, cn, h2, us, note)
+    format!("{}\n\n{}\n\n{}\n\n{}\n\n{}\n\n{}", h1, cn, h2, us, legend, note)
 }
 
 fn replace_market(path: &Path, block: &str) -> bool {

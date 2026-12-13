@@ -2,22 +2,39 @@
   <a href="README.md">简体中文</a> · <b>English</b>
 </p>
 
-# Hi, I'm 1012905 👋
+<h1 align="center">Hi, I'm 1012905 👋</h1>
 
-> Developer from Guiyang, Guizhou — into coding, funds, ACG and Blue Archive.
+<p align="center">
+  <b>Rust developer · building local-first AI tools</b><br>
+  Based in Guiyang, China. I write code, watch the markets, and drop by Schale when I can.
+</p>
 
-## 🧑‍💻 About
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/AI%20Agent-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agent">
+  <img src="https://img.shields.io/badge/Blue%20Archive-00A3E0?style=for-the-badge" alt="Blue Archive">
+</p>
 
-- 🔭 Currently maintaining **[DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs)** — a local-first open-source AI coding agent (Rust / DeepSeek / OpenAI-compatible)
-- 🌱 Exploring Rust, frontend, and small open-source tools
-- 💬 Interested in programming, funds, ACG, cooking, Blue Archive and Delta Force
-- 📍 Based in Guiyang, Guizhou, China
+## 🧑‍💻 About me
 
-## 🚀 Currently building
+- 🔭 **Maintaining**：[DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) — a local-first, open-source AI coding agent
+- 🛠 **Stack**：Rust / TypeScript / Vue / Tauri, plus small front-end utilities
+- 🌱 **Into**：programming, funds, ACG, cooking, Blue Archive and Delta Force
+- 📍 **Based in**：Guiyang, Guizhou, China ｜ 📫 contact below
 
-A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-compatible models across desktop, terminal/TUI, browser and editor (ACP). Stars, issues and discussions are welcome.
+## 🚀 Selected projects
 
-## 📊 GitHub
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) [![stars](https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&label=stars&logo=github)](https://github.com/1012905/DeepSeek-Reasonix-rs) | Local-first AI coding agent: reads your project, edits files, runs commands and tests with per-call permissions, plan mode and file rewind. Bring your own DeepSeek / OpenAI-compatible model; use it from the desktop app, TUI, browser or editor via ACP | Rust · Vue · Tauri |
+| [DailyMentalMath](https://github.com/1012905/DailyMentalMath) | Daily mental-math trainer: 17 exercise types, 4 modes, achievements and stats. Fully offline, installable as a PWA or desktop app | Solid.js · Vite · Tauri |
+| [MeloHeal](https://github.com/1012905/MeloHeal) | Local-only music library and playlist manager with random pick and listening stats. No account, no backend, no tracking | Solid.js · Vite · Tauri |
+| [reasonix-registry](https://github.com/1012905/reasonix-registry) | Signed content registry for Reasonix Studio: skills, themes, MCP manifests and plugins, published as a minisign-signed index after PR review | JavaScript · CI |
+
+> ⭐ If any of these helped you, a star is the best encouragement.
+
+## 📊 GitHub at a glance
 
 <!-- GITHUB:START -->
 <p align="center"><a href="https://github.com/1012905"><img src="assets/github/activity-en.svg" alt="GitHub activity" width="100%"></a></p>
@@ -33,55 +50,47 @@ A local-first AI coding agent written in Rust, supporting DeepSeek and OpenAI-co
 > 🏫 Sensei, care to drop by Schale?
 
 <p align="center">
-  <img src="https://static.wikitide.net/bluearchivewiki/e/e7/BG_CS_Arona.jpg" alt="Arona wallpaper" width="520">
+  <img src="https://static.wikitide.net/bluearchivewiki/e/e7/BG_CS_Arona.jpg" alt="Arona wallpaper" width="420">
 </p>
 
 <p align="center">🩵 Arona</p>
 
 <p align="center">
-  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="300" alt="Yuzu"></a>
-  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="300" alt="Momoi"></a>
-</p>
-
-<p align="center">
-  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="300" alt="Midori"></a>
-  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="300" alt="Arisu"></a>
+  <a href="https://bluearchive.wiki/wiki/Yuzu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/2/27/Yuzu_02.png/262px-Yuzu_02.png" height="170" alt="Yuzu"></a>
+  <a href="https://bluearchive.wiki/wiki/Momoi"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/6e/Momoi_02.png/414px-Momoi_02.png" height="170" alt="Momoi"></a>
+  <a href="https://bluearchive.wiki/wiki/Midori"><img src="https://static.wikitide.net/bluearchivewiki/thumb/f/f8/Midori_02.png/361px-Midori_02.png" height="170" alt="Midori"></a>
+  <a href="https://bluearchive.wiki/wiki/Arisu"><img src="https://static.wikitide.net/bluearchivewiki/thumb/6/69/Arisu_02.png/424px-Arisu_02.png" height="170" alt="Arisu"></a>
 </p>
 
 <p align="center">🕹️ Game Development Department: Yuzu · Momoi · Midori · Arisu</p>
 
-[![Blue Archive](https://img.shields.io/badge/Blue%20Archive-%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88-00A3E0?style=for-the-badge)](https://www.bluearchive.com/)
-[![Sensei](https://img.shields.io/badge/%E8%80%81%E5%B8%88-%E5%8A%A0%E6%B2%B9%EF%BC%81-F7B500?style=for-the-badge)](https://www.bluearchive.com/)
+<p align="center">
+  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/Blue%20Archive-%E8%94%9A%E8%93%9D%E6%A1%A3%E6%A1%88-00A3E0?style=for-the-badge" alt="Blue Archive"></a>
+  <a href="https://www.bluearchive.com/"><img src="https://img.shields.io/badge/%E8%80%81%E5%B8%88-%E5%8A%A0%E6%B2%B9%EF%BC%81-F7B500?style=for-the-badge" alt="Sensei"></a>
+</p>
 
-## 📈 Funds & Stocks (daily refresh)
+## 📈 Market snapshot (daily)
 
 > A-share convention: **🔴 red = up, 🟢 green = down**. Quotes from Eastmoney, refreshed daily after market close; last close on weekends/holidays.
 
 <!-- MARKET:START -->
 ### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
-
-<p align="center"><img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="48%"> <img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="31%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="31%"> <img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="31%"></p>
 
 ### 🇺🇸 US markets
 
-<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="31%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="31%"> <img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="31%"></p>
 
-<p align="center"><img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="48%"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="210"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="210"></p>
 
 > Snapshot: last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->
 
-[![Up](https://img.shields.io/badge/%E6%B6%A8-%E7%BA%A2-E74C3C?style=for-the-badge)](https://www.sse.com.cn/)
-[![Down](https://img.shields.io/badge/%E8%B7%8C-%E7%BB%BF-2EA44F?style=for-the-badge)](https://www.sse.com.cn/)
-
 ## 🏖️ Contact
 
-🌸 mail：**<10129hys@gmail.com>**
-
-🌸 backup mail：**<246839837@qq.com>**
-
-🐙 GitHub：**[1012905](https://github.com/1012905)**
-
-📍 location：**Guiyang, Guizhou, China**
+<p align="center">
+  <a href="mailto:10129hys@gmail.com"><img src="https://img.shields.io/badge/Gmail-10129hys%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="mailto:246839837@qq.com"><img src="https://img.shields.io/badge/Email-246839837%40qq.com-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/1012905"><img src="https://img.shields.io/badge/GitHub-1012905-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
