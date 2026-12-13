@@ -22,8 +22,6 @@
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js">
   <img src="https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&amp;logo=tauri&amp;logoColor=black" alt="Tauri">
-  <img src="https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge&amp;logo=solid&amp;logoColor=white" alt="SolidJS">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&amp;logo=vite&amp;logoColor=white" alt="Vite">
 </p>
 
 ## 🚀 Currently maintaining
