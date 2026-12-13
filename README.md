@@ -5,7 +5,7 @@
 
   <h1>你好，我是 F74A9 👋</h1>
 
-  <p><b>Rust / Tauri · Local-first AI Agent · 贵阳</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 作者。做离线可用、逐次授权、数据归用户的开发工具。</p>
+  <p><b>Rust / Tauri · Local-first AI Agent · 贵阳</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 的 Rust 重写作者 / 2.x 维护者。做本地运行、权限可控、模型自选的开发工具。</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
@@ -14,29 +14,30 @@
   </p>
 </div>
 
-> **工具应该归用户所有**：本地优先、离线可用、自带模型。
+> **工具应该归用户所有**：本地运行、权限可控、模型自选。
 
 ## 🔭 现在在做
 
-- 🚀 **DeepSeek-Reasonix-rs**：本地优先 AI 编程助手的功能迭代与文档完善。
+- 🚀 **DeepSeek-Reasonix-rs**：2.x / Reasonix Studio 的功能迭代与文档维护。
 - 🔐 **reasonix-registry**：技能 / 主题 / MCP / 插件的签名内容仓库，PR 审核后发布。
 - 📈 **每日行情卡片**：A 股与美股收盘数据自动更新，涨红跌绿。
 
 ## ⭐ 精选项目
 
-### [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&amp;logo=github&amp;label=stars" alt="stars"></a>
+### [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&amp;logo=github&amp;label=stars" alt="stars"></a> <img src="https://img.shields.io/badge/license-GPLv3-7C3AED?style=flat-square" alt="GPLv3">
 
-> 读取项目 → 编辑文件 → 执行命令与测试，每一步都由你确认、可回溯。
+> 开源 AI 编程助手：在本地运行，读取项目、编辑文件、执行命令与测试；权限、模型、插件都可配置。
 
 | 关键能力 | 它解决什么 |
 | :--- | :--- |
-| **逐次授权** | 文件读写、命令调用逐次确认，Agent 不越权 |
-| **计划模式** | 先给方案再动手，复杂任务可先审后做 |
-| **文件回溯** | 改动可回退，实验不怕弄坏工作区 |
-| **四种入口** | 桌面端 · 终端 TUI · 浏览器 · 编辑器 ACP |
-| **自带模型** | DeepSeek 或任意 OpenAI 兼容模型，数据留在本地 |
+| **权限分级** | 可设成每步确认，也可让常规操作在规则内自动执行；forbid 规则始终生效 |
+| **计划模式** | 先给方案，你批准后再动手 |
+| **文件回溯** | 编辑工具改过的文件可按对话轮次回退，不动 git 历史 |
+| **四种入口** | 桌面 Studio · 终端 TUI · 浏览器 · ACP 宿主（不随包提供 VS Code 插件） |
+| **模型自选** | DeepSeek 预置，任意 OpenAI 兼容端点可接入；密钥由你保管 |
+| **插件生态** | MCP 工具 / 提示词 / 资源 + Extension Protocol v2，配置都在 `reasonix.toml` |
 
-<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix 桌面端预览"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix Studio 桌面端预览"></p>
 
 <p align="center">
   <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/文档站-在线阅读-7C3AED?style=for-the-badge" alt="Docs"></a>
@@ -76,7 +77,7 @@
 ## 🧑‍💻 关于我
 
 - 🧭 **当前主题**：Local-first / AI Agent / 桌面工具。
-- 🧪 **工程偏好**：可验证、可回滚、数据留在本地；不喜欢「只在演示里好看」的工具。
+- 🧪 **工程偏好**：可验证、可回滚、密钥由你保管；不喜欢「只在演示里好看」的工具。
 - 📚 **也在关注**：基金、ACG、烹饪、蔚蓝档案、三角洲行动。
 - 📍 **坐标**：贵州贵阳 🇨🇳。
 

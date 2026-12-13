@@ -5,7 +5,7 @@
 
   <h1>Hi, I'm F74A9 👋</h1>
 
-  <p><b>Rust / Tauri · Local-first AI Agent · Guiyang, China</b><br>GitHub: 1012905, author of DeepSeek-Reasonix-rs. I build tools that stay local, ask before acting, and keep data under your control.</p>
+  <p><b>Rust / Tauri · Local-first AI Agent · Guiyang, China</b><br>GitHub: 1012905, author of the Rust rewrite and 2.x maintainer of DeepSeek-Reasonix-rs. I build tools that run locally, keep permissions explicit, and let you pick the model.</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
@@ -14,29 +14,30 @@
   </p>
 </div>
 
-> **Tools should belong to users**: local-first, offline-friendly, bring your own model.
+> **Tools should belong to users**: local runtime, explicit permissions, your choice of model.
 
 ## 🔭 Currently working on
 
-- 🚀 **DeepSeek-Reasonix-rs**: shipping features and docs for a local-first AI coding agent.
+- 🚀 **DeepSeek-Reasonix-rs**: features and docs for the 2.x / Reasonix Studio line.
 - 🔐 **reasonix-registry**: signed registry for community skills, themes, MCP servers and plugins, reviewed via PR.
 - 📈 **Daily market cards**: A-share and US market snapshots, updated after close. Red = up, green = down.
 
 ## ⭐ Featured work
 
-### [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&amp;logo=github&amp;label=stars" alt="stars"></a>
+### [DeepSeek-Reasonix-rs](https://github.com/1012905/DeepSeek-Reasonix-rs) <a href="https://github.com/1012905/DeepSeek-Reasonix-rs/stargazers"><img src="https://img.shields.io/github/stars/1012905/DeepSeek-Reasonix-rs?style=flat-square&amp;logo=github&amp;label=stars" alt="stars"></a> <img src="https://img.shields.io/badge/license-GPLv3-7C3AED?style=flat-square" alt="GPLv3">
 
-> Reads your project, edits files, runs commands and tests — every step is approved by you and reversible.
+> Open-source AI coding assistant: runs on your machine, reads your project, edits files and runs commands and tests. Permissions, models and plugins are all configurable.
 
 | Capability | Why it matters |
 | :--- | :--- |
-| **Per-call approval** | File writes and command calls need explicit confirmation |
+| **Permission levels** | Ask every time, or let routine actions run within rules; forbid rules always hold |
 | **Plan mode** | Review the plan before the agent touches your code |
-| **File rewind** | Experiments are safe: changes can be rolled back |
-| **Four entry points** | Desktop app · terminal TUI · browser · editor via ACP |
-| **BYO model** | DeepSeek or any OpenAI-compatible model; data stays local |
+| **File rewind** | Rewind files changed by edit tools by conversation turn, without touching git history |
+| **Four entry points** | Studio desktop · terminal TUI · browser · ACP hosts (no bundled VS Code extension) |
+| **BYO model** | DeepSeek preset, any OpenAI-compatible endpoint; your keys stay yours |
+| **Plugin ecosystem** | MCP tools, prompts and resources + Extension Protocol v2, configured in `reasonix.toml` |
 
-<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix desktop preview"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/1012905/DeepSeek-Reasonix-rs/main/docs/desktop-v2-layout-preview.png" width="82%" alt="Reasonix Studio desktop preview"></p>
 
 <p align="center">
   <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Docs-Website-7C3AED?style=for-the-badge" alt="Docs"></a>
@@ -76,7 +77,7 @@
 ## 🧑‍💻 About me
 
 - 🧭 **Current focus**: local-first tools, AI agents, desktop apps.
-- 🧪 **Engineering taste**: verifiable, reversible, and local by default — no "demo-only" tools.
+- 🧪 **Engineering taste**: verifiable, reversible, keys under your control — no "demo-only" tools.
 - 📚 **Also into**: funds, ACG, cooking, Blue Archive, Delta Force.
 - 📍 **Based in**: Guiyang, Guizhou, China 🇨🇳.
 
