@@ -5,7 +5,7 @@
 
   <h1>你好，我是 F74A9 👋</h1>
 
-  <p><b>Rust / Tauri · Local-first AI Agent · 贵阳</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 的 Rust 重写作者 / 2.x 维护者。做本地运行、权限可控、模型自选的开发工具。</p>
+  <p><b>在贵阳写 Rust，做 AI Agent 和桌面工具。</b><br>GitHub：1012905，DeepSeek-Reasonix-rs 的 Rust 重写作者 / 2.x 维护者。做本地运行、权限可控、模型自选的开发工具。</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>

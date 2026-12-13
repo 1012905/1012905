@@ -5,7 +5,7 @@
 
   <h1>Hi, I'm F74A9 👋</h1>
 
-  <p><b>Rust / Tauri · Local-first AI Agent · Guiyang, China</b><br>GitHub: 1012905, author of the Rust rewrite and 2.x maintainer of DeepSeek-Reasonix-rs. I build tools that run locally, keep permissions explicit, and let you pick the model.</p>
+  <p><b>I write Rust in Guiyang, building AI agents and desktop tools.</b><br>GitHub: 1012905, author of the Rust rewrite and 2.x maintainer of DeepSeek-Reasonix-rs. I build tools that run locally, keep permissions explicit, and let you pick the model.</p>
 
   <p>
     <a href="https://1012905.github.io/DeepSeek-Reasonix-rs/"><img src="https://img.shields.io/badge/Website-Docs-7C3AED?style=for-the-badge" alt="Website"></a>
