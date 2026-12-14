@@ -62,11 +62,11 @@
 <summary>📊 Show GitHub activity and stats</summary>
 
 <!-- GITHUB:START -->
-<p align="center"><a href="https://github.com/1012905"><img src="assets/github/activity.svg" alt="GitHub activity" width="100%"></a></p>
+<p align="center"><a href="https://github.com/1012905"><img src="assets/github/activity-en.svg" alt="GitHub activity" width="100%"></a></p>
 
 <p align="center">
-  <a href="https://github.com/1012905"><img src="assets/github/stats.svg" alt="GitHub stats" width="49%"></a>
-  <a href="https://github.com/1012905"><img src="assets/github/langs.svg" alt="Top languages" width="49%"></a>
+  <a href="https://github.com/1012905"><img src="assets/github/stats-en.svg" alt="GitHub stats" width="49%"></a>
+  <a href="https://github.com/1012905"><img src="assets/github/langs-en.svg" alt="Top languages" width="49%"></a>
 </p>
 <!-- GITHUB:END -->
 
@@ -107,17 +107,19 @@
 <!-- MARKET:START -->
 ### 🇨🇳 A-shares
 
-<p align="center"><img src="assets/cards-v3/sh000001.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001.svg" alt="Shenzhen Component" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sh000001-en.svg" alt="Shanghai Composite" width="48%"> <img src="assets/cards-v3/sz399001-en.svg" alt="Shenzhen Component" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/sz399006.svg" alt="ChiNext" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sz399006-en.svg" alt="ChiNext" width="48%"></p>
 
 ### 🇺🇸 US markets
 
-<p align="center"><img src="assets/cards-v3/nasdaq.svg" alt="Nasdaq" width="48%"> <img src="assets/cards-v3/dowjones.svg" alt="Dow Jones" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/nasdaq-en.svg" alt="Nasdaq Composite" width="48%"> <img src="assets/cards-v3/dowjones-en.svg" alt="Dow Jones" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/sp500.svg" alt="S&P 500" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/sp500-en.svg" alt="S&amp;P 500" width="48%"></p>
 
-<p align="center"><img src="assets/cards-v3/legend-a.svg" alt="A-share legend" width="48%"> <img src="assets/cards-v3/legend-us.svg" alt="US market legend" width="48%"></p>
+<p align="center"><img src="assets/cards-v3/legend-a-en.svg" alt="A-share legend" width="48%"> <img src="assets/cards-v3/legend-us-en.svg" alt="US legend" width="48%"></p>
+
+> Snapshot: last close on weekends/holidays · For information only, not investment advice
 <!-- MARKET:END -->
 
 </details>

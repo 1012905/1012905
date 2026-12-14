@@ -118,6 +118,8 @@
 <p align="center"><img src="assets/cards-v3/sp500.svg" alt="标普500" width="48%"></p>
 
 <p align="center"><img src="assets/cards-v3/legend-a.svg" alt="A 股说明" width="48%"> <img src="assets/cards-v3/legend-us.svg" alt="美股说明" width="48%"></p>
+
+> 数据抓取：周末/休市显示最近收盘 · 仅供参考，不构成投资建议
 <!-- MARKET:END -->
 
 </details>
