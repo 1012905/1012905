@@ -14,18 +14,18 @@
   <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">深证成指</text>
   <text x="26" y="62" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b98ac">指数: 399001 · 最近收盘 · 红涨绿跌</text>
   <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">东方财富 · 仅供参考</text>
-  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">10748.88</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">10771.87</text>
   <rect x="26" y="128" width="188" height="28" rx="14" fill="#ff5c5c" fill-opacity="0.15" stroke="#ff5c5c" stroke-opacity="0.35"/>
-  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#ff5c5c">▲ 64.52 (+0.60%)</text>
+  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#ff5c5c">▲ 22.99 (+0.21%)</text>
   <text x="240" y="84" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8b98ac">日内区间</text>
   <rect x="240" y="98" width="174" height="6" rx="3" fill="#2b3649"/>
-  <line x1="242.8" y1="92" x2="242.8" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <circle cx="305.9" cy="101" r="5" fill="#ff5c5c" stroke="#ffffff" stroke-width="1.8"/>
-  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">10681.53</text>
-  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">10859.45</text>
+  <line x1="348.3" y1="92" x2="348.3" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="370.7" cy="101" r="5" fill="#ff5c5c" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">10637.37</text>
+  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">10816.48</text>
   <line x1="26" y1="168" x2="414" y2="168" stroke="#2b3649" stroke-width="1"/>
-  <text x="26" y="185" font-size="9" fill="#7d8ba0">高</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">10859.45</text>
-  <text x="128" y="185" font-size="9" fill="#7d8ba0">低</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">10681.53</text>
-  <text x="230" y="185" font-size="9" fill="#7d8ba0">开</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">10753.41</text>
-  <text x="332" y="185" font-size="9" fill="#7d8ba0">量</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">5.84亿</text>
+  <text x="26" y="185" font-size="9" fill="#7d8ba0">高</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">10816.48</text>
+  <text x="128" y="185" font-size="9" fill="#7d8ba0">低</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">10637.37</text>
+  <text x="230" y="185" font-size="9" fill="#7d8ba0">开</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">10690.60</text>
+  <text x="332" y="185" font-size="9" fill="#7d8ba0">量</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">5.05亿</text>
 </svg>
