@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
   <defs>
     <linearGradient id="bg-sz399006" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#182236"/><stop offset="1" stop-color="#0d1421"/></linearGradient>
-    <radialGradient id="glow-sz399006" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0.20"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-sz399006" cx="1" cy="0" r="1"><stop offset="0" stop-color="#ff5c5c" stop-opacity="0.20"/><stop offset="1" stop-color="#ff5c5c" stop-opacity="0"/></radialGradient>
     <clipPath id="clip-sz399006"><rect x="6" y="6" width="428" height="208" rx="18"/></clipPath>
   </defs>
   <rect x="6" y="6" width="428" height="208" rx="18" fill="url(#bg-sz399006)" stroke="#2a3549" stroke-width="1"/>
   <g clip-path="url(#clip-sz399006)">
     <rect x="6" y="6" width="428" height="208" fill="url(#glow-sz399006)"/>
-    <rect x="6" y="6" width="428" height="3" fill="#3fb950" opacity="0.9"/>
-    <circle cx="404" cy="34" r="28" fill="#3fb950" opacity="0.07"/>
-    <circle cx="404" cy="34" r="28" fill="none" stroke="#3fb950" stroke-opacity="0.18"/>
+    <rect x="6" y="6" width="428" height="3" fill="#ff5c5c" opacity="0.9"/>
+    <circle cx="404" cy="34" r="28" fill="#ff5c5c" opacity="0.07"/>
+    <circle cx="404" cy="34" r="28" fill="none" stroke="#ff5c5c" stroke-opacity="0.18"/>
   </g>
   <text x="26" y="43" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#f3f7fd">ChiNext</text>
   <text x="26" y="62" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="10" fill="#8b98ac">Index: 399006 · Last close</text>
-  <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">腾讯财经(备用) · info only</text>
-  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">2238.04</text>
-  <rect x="26" y="128" width="188" height="28" rx="14" fill="#3fb950" fill-opacity="0.15" stroke="#3fb950" stroke-opacity="0.35"/>
-  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#3fb950">▲ 10.71 (+0.48%)</text>
+  <text x="414" y="62" text-anchor="end" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#66738a">东方财富 · info only</text>
+  <text x="26" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="-0.5">2189.33</text>
+  <rect x="26" y="128" width="188" height="28" rx="14" fill="#ff5c5c" fill-opacity="0.15" stroke="#ff5c5c" stroke-opacity="0.35"/>
+  <text x="38" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#ff5c5c">▼ 48.71 (-2.18%)</text>
   <text x="240" y="84" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="9" fill="#8b98ac">Day range</text>
   <rect x="240" y="98" width="174" height="6" rx="3" fill="#2b3649"/>
-  <line x1="240.0" y1="92" x2="240.0" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <circle cx="414.0" cy="101" r="5" fill="#3fb950" stroke="#ffffff" stroke-width="1.8"/>
-  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2227.33</text>
-  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2238.04</text>
+  <line x1="379.4" y1="92" x2="379.4" y2="110" stroke="#8492a6" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <circle cx="240.0" cy="101" r="5" fill="#ff5c5c" stroke="#ffffff" stroke-width="1.8"/>
+  <text x="240" y="124" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2189.33</text>
+  <text x="414" y="124" text-anchor="end" font-family="system-ui, sans-serif" font-size="9" fill="#8b98ac">2250.14</text>
   <line x1="26" y1="168" x2="414" y2="168" stroke="#2b3649" stroke-width="1"/>
-  <text x="26" y="185" font-size="9" fill="#7d8ba0">High</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">2238.04</text>
-  <text x="128" y="185" font-size="9" fill="#7d8ba0">Low</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">2227.33</text>
-  <text x="230" y="185" font-size="9" fill="#7d8ba0">Open</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">2227.33</text>
-  <text x="332" y="185" font-size="9" fill="#7d8ba0">Vol</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">133.77M</text>
+  <text x="26" y="185" font-size="9" fill="#7d8ba0">High</text><text x="26" y="202" font-size="12" font-weight="600" fill="#e7eef8">2250.14</text>
+  <text x="128" y="185" font-size="9" fill="#7d8ba0">Low</text><text x="128" y="202" font-size="12" font-weight="600" fill="#e7eef8">2189.33</text>
+  <text x="230" y="185" font-size="9" fill="#7d8ba0">Open</text><text x="230" y="202" font-size="12" font-weight="600" fill="#e7eef8">2226.02</text>
+  <text x="332" y="185" font-size="9" fill="#7d8ba0">Vol</text><text x="332" y="202" font-size="12" font-weight="600" fill="#e7eef8">155.40M</text>
 </svg>
